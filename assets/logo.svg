@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 60" width="200" height="60">
+  <defs>
+    <linearGradient id="trainGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F28C28" />
+      <stop offset="100%" stop-color="#E07010" />
+    </linearGradient>
+    <linearGradient id="bodyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B2A4A" />
+      <stop offset="100%" stop-color="#143F6B" />
+    </linearGradient>
+  </defs>
+  <!-- Bullet Train Aerodynamic Nose -->
+  <path d="M10,42 C25,42 45,35 60,25 C75,15 95,15 110,15 L175,15 C185,15 190,20 190,30 C190,40 180,45 170,45 L10,45 Z" fill="url(#bodyGrad)" />
+  <!-- High Speed Stripe -->
+  <path d="M25,40 C45,38 75,25 110,25 L180,25 C185,25 188,28 188,32 C188,36 182,38 175,38 L25,40 Z" fill="url(#trainGrad)" />
+  <!-- Cockpit Windshield -->
+  <path d="M35,28 C45,24 60,20 75,20 L85,20 C75,26 60,30 45,32 Z" fill="#60A5FA" opacity="0.9" />
+  <!-- Passenger Windows -->
+  <rect x="95" y="21" width="12" height="6" rx="1.5" fill="#FFFFFF" opacity="0.85" />
+  <rect x="115" y="21" width="12" height="6" rx="1.5" fill="#FFFFFF" opacity="0.85" />
+  <rect x="135" y="21" width="12" height="6" rx="1.5" fill="#FFFFFF" opacity="0.85" />
+  <rect x="155" y="21" width="12" height="6" rx="1.5" fill="#FFFFFF" opacity="0.85" />
+  <!-- Speed Lines -->
+  <line x1="5" y1="48" x2="185" y2="48" stroke="#F28C28" stroke-width="2.5" stroke-linecap="round" />
+  <line x1="15" y1="52" x2="160" y2="52" stroke="#0B2A4A" stroke-width="1.5" stroke-linecap="round" />
+</svg>

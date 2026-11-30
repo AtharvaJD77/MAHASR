@@ -1,0 +1,506 @@
+[
+  {
+    "id": "BKC",
+    "name": "Mumbai BKC",
+    "nameHi": "मुंबई बीकेसी",
+    "nameMr": "मुंबई बीकेसी",
+    "code": "MBKC",
+    "sequence": 1,
+    "coordinates": { "lat": 19.0596, "lng": 72.8656 },
+    "distanceFromBKC": 0,
+    "facilities": {
+      "waitingLounge": true,
+      "foodCourt": true,
+      "restroom": true,
+      "atm": true,
+      "wheelchairAssistance": true,
+      "baggageHelp": true,
+      "prayerRoom": true,
+      "pharmacy": true,
+      "wifi": true,
+      "chargingPoints": true,
+      "cloakroom": true,
+      "touristInfo": true
+    },
+    "parking": {
+      "available": true,
+      "capacity": 1200,
+      "chargePerHour": 40,
+      "evCharging": true
+    },
+    "taxi": {
+      "uberAvailable": true,
+      "olaAvailable": true,
+      "prePaidTaxi": true,
+      "autoRickshaw": false
+    },
+    "platforms": [
+      { "number": 1, "length": 450, "side": "left" },
+      { "number": 2, "length": 450, "side": "right" }
+    ],
+    "address": "Bandra-Kurla Complex, Mumbai, Maharashtra 400051",
+    "contactPhone": "1800-123-0001"
+  },
+  {
+    "id": "TNE",
+    "name": "Thane",
+    "nameHi": "ठाणे",
+    "nameMr": "ठाणे",
+    "code": "THNE",
+    "sequence": 2,
+    "coordinates": { "lat": 19.1850, "lng": 73.0220 },
+    "distanceFromBKC": 35,
+    "facilities": {
+      "waitingLounge": true,
+      "foodCourt": true,
+      "restroom": true,
+      "atm": true,
+      "wheelchairAssistance": true,
+      "baggageHelp": true,
+      "prayerRoom": false,
+      "pharmacy": false,
+      "wifi": true,
+      "chargingPoints": true,
+      "cloakroom": false,
+      "touristInfo": false
+    },
+    "parking": {
+      "available": true,
+      "capacity": 600,
+      "chargePerHour": 30,
+      "evCharging": true
+    },
+    "taxi": {
+      "uberAvailable": true,
+      "olaAvailable": true,
+      "prePaidTaxi": false,
+      "autoRickshaw": true
+    },
+    "platforms": [
+      { "number": 1, "length": 450, "side": "left" },
+      { "number": 2, "length": 450, "side": "right" }
+    ],
+    "address": "Thane Station Road, Thane, Maharashtra 400601",
+    "contactPhone": "1800-123-0002"
+  },
+  {
+    "id": "VIR",
+    "name": "Virar",
+    "nameHi": "विरार",
+    "nameMr": "विरार",
+    "code": "VRAR",
+    "sequence": 3,
+    "coordinates": { "lat": 19.4580, "lng": 72.8120 },
+    "distanceFromBKC": 72,
+    "facilities": {
+      "waitingLounge": true,
+      "foodCourt": false,
+      "restroom": true,
+      "atm": true,
+      "wheelchairAssistance": true,
+      "baggageHelp": true,
+      "prayerRoom": false,
+      "pharmacy": false,
+      "wifi": true,
+      "chargingPoints": true,
+      "cloakroom": false,
+      "touristInfo": false
+    },
+    "parking": {
+      "available": true,
+      "capacity": 400,
+      "chargePerHour": 25,
+      "evCharging": false
+    },
+    "taxi": {
+      "uberAvailable": true,
+      "olaAvailable": true,
+      "prePaidTaxi": false,
+      "autoRickshaw": true
+    },
+    "platforms": [
+      { "number": 1, "length": 450, "side": "left" },
+      { "number": 2, "length": 450, "side": "right" }
+    ],
+    "address": "MAHSR Virar Station, Virar West, Maharashtra 401303",
+    "contactPhone": "1800-123-0003"
+  },
+  {
+    "id": "BSR",
+    "name": "Boisar",
+    "nameHi": "बोईसर",
+    "nameMr": "बोईसर",
+    "code": "BSAR",
+    "sequence": 4,
+    "coordinates": { "lat": 19.7960, "lng": 72.7640 },
+    "distanceFromBKC": 111,
+    "facilities": {
+      "waitingLounge": true,
+      "foodCourt": false,
+      "restroom": true,
+      "atm": true,
+      "wheelchairAssistance": true,
+      "baggageHelp": false,
+      "prayerRoom": false,
+      "pharmacy": false,
+      "wifi": true,
+      "chargingPoints": true,
+      "cloakroom": false,
+      "touristInfo": false
+    },
+    "parking": {
+      "available": true,
+      "capacity": 300,
+      "chargePerHour": 20,
+      "evCharging": false
+    },
+    "taxi": {
+      "uberAvailable": false,
+      "olaAvailable": true,
+      "prePaidTaxi": false,
+      "autoRickshaw": true
+    },
+    "platforms": [
+      { "number": 1, "length": 450, "side": "left" },
+      { "number": 2, "length": 450, "side": "right" }
+    ],
+    "address": "MAHSR Boisar Station, Boisar, Maharashtra 401501",
+    "contactPhone": "1800-123-0004"
+  },
+  {
+    "id": "VPI",
+    "name": "Vapi",
+    "nameHi": "वापी",
+    "nameMr": "वापी",
+    "code": "VAPI",
+    "sequence": 5,
+    "coordinates": { "lat": 20.3730, "lng": 72.9100 },
+    "distanceFromBKC": 152,
+    "facilities": {
+      "waitingLounge": true,
+      "foodCourt": true,
+      "restroom": true,
+      "atm": true,
+      "wheelchairAssistance": true,
+      "baggageHelp": true,
+      "prayerRoom": false,
+      "pharmacy": false,
+      "wifi": true,
+      "chargingPoints": true,
+      "cloakroom": false,
+      "touristInfo": false
+    },
+    "parking": {
+      "available": true,
+      "capacity": 500,
+      "chargePerHour": 25,
+      "evCharging": true
+    },
+    "taxi": {
+      "uberAvailable": true,
+      "olaAvailable": true,
+      "prePaidTaxi": false,
+      "autoRickshaw": true
+    },
+    "platforms": [
+      { "number": 1, "length": 450, "side": "left" },
+      { "number": 2, "length": 450, "side": "right" }
+    ],
+    "address": "MAHSR Vapi Station, Vapi, Gujarat 396191",
+    "contactPhone": "1800-123-0005"
+  },
+  {
+    "id": "BLM",
+    "name": "Bilimora",
+    "nameHi": "बिलिमोरा",
+    "nameMr": "बिलिमोरा",
+    "code": "BLMR",
+    "sequence": 6,
+    "coordinates": { "lat": 20.7700, "lng": 72.9600 },
+    "distanceFromBKC": 188,
+    "facilities": {
+      "waitingLounge": true,
+      "foodCourt": false,
+      "restroom": true,
+      "atm": false,
+      "wheelchairAssistance": true,
+      "baggageHelp": false,
+      "prayerRoom": false,
+      "pharmacy": false,
+      "wifi": true,
+      "chargingPoints": true,
+      "cloakroom": false,
+      "touristInfo": false
+    },
+    "parking": {
+      "available": true,
+      "capacity": 200,
+      "chargePerHour": 20,
+      "evCharging": false
+    },
+    "taxi": {
+      "uberAvailable": false,
+      "olaAvailable": false,
+      "prePaidTaxi": false,
+      "autoRickshaw": true
+    },
+    "platforms": [
+      { "number": 1, "length": 450, "side": "left" },
+      { "number": 2, "length": 450, "side": "right" }
+    ],
+    "address": "MAHSR Bilimora Station, Bilimora, Gujarat 396321",
+    "contactPhone": "1800-123-0006"
+  },
+  {
+    "id": "SRT",
+    "name": "Surat",
+    "nameHi": "सूरत",
+    "nameMr": "सुरत",
+    "code": "SRAT",
+    "sequence": 7,
+    "coordinates": { "lat": 21.1702, "lng": 72.8311 },
+    "distanceFromBKC": 263,
+    "facilities": {
+      "waitingLounge": true,
+      "foodCourt": true,
+      "restroom": true,
+      "atm": true,
+      "wheelchairAssistance": true,
+      "baggageHelp": true,
+      "prayerRoom": true,
+      "pharmacy": true,
+      "wifi": true,
+      "chargingPoints": true,
+      "cloakroom": true,
+      "touristInfo": true
+    },
+    "parking": {
+      "available": true,
+      "capacity": 1000,
+      "chargePerHour": 35,
+      "evCharging": true
+    },
+    "taxi": {
+      "uberAvailable": true,
+      "olaAvailable": true,
+      "prePaidTaxi": true,
+      "autoRickshaw": true
+    },
+    "platforms": [
+      { "number": 1, "length": 450, "side": "left" },
+      { "number": 2, "length": 450, "side": "right" }
+    ],
+    "address": "MAHSR Surat Station, Sarthana, Surat, Gujarat 395006",
+    "contactPhone": "1800-123-0007"
+  },
+  {
+    "id": "BHR",
+    "name": "Bharuch",
+    "nameHi": "भरूच",
+    "nameMr": "भरूच",
+    "code": "BRCH",
+    "sequence": 8,
+    "coordinates": { "lat": 21.7051, "lng": 72.9959 },
+    "distanceFromBKC": 316,
+    "facilities": {
+      "waitingLounge": true,
+      "foodCourt": false,
+      "restroom": true,
+      "atm": true,
+      "wheelchairAssistance": true,
+      "baggageHelp": false,
+      "prayerRoom": false,
+      "pharmacy": false,
+      "wifi": true,
+      "chargingPoints": true,
+      "cloakroom": false,
+      "touristInfo": false
+    },
+    "parking": {
+      "available": true,
+      "capacity": 350,
+      "chargePerHour": 20,
+      "evCharging": false
+    },
+    "taxi": {
+      "uberAvailable": false,
+      "olaAvailable": true,
+      "prePaidTaxi": false,
+      "autoRickshaw": true
+    },
+    "platforms": [
+      { "number": 1, "length": 450, "side": "left" },
+      { "number": 2, "length": 450, "side": "right" }
+    ],
+    "address": "MAHSR Bharuch Station, Bharuch, Gujarat 392001",
+    "contactPhone": "1800-123-0008"
+  },
+  {
+    "id": "VDA",
+    "name": "Vadodara",
+    "nameHi": "वडोदरा",
+    "nameMr": "वडोदरा",
+    "code": "VDRA",
+    "sequence": 9,
+    "coordinates": { "lat": 22.3072, "lng": 73.1812 },
+    "distanceFromBKC": 393,
+    "facilities": {
+      "waitingLounge": true,
+      "foodCourt": true,
+      "restroom": true,
+      "atm": true,
+      "wheelchairAssistance": true,
+      "baggageHelp": true,
+      "prayerRoom": true,
+      "pharmacy": true,
+      "wifi": true,
+      "chargingPoints": true,
+      "cloakroom": true,
+      "touristInfo": true
+    },
+    "parking": {
+      "available": true,
+      "capacity": 900,
+      "chargePerHour": 35,
+      "evCharging": true
+    },
+    "taxi": {
+      "uberAvailable": true,
+      "olaAvailable": true,
+      "prePaidTaxi": true,
+      "autoRickshaw": true
+    },
+    "platforms": [
+      { "number": 1, "length": 450, "side": "left" },
+      { "number": 2, "length": 450, "side": "right" }
+    ],
+    "address": "MAHSR Vadodara Station, Vadodara, Gujarat 390001",
+    "contactPhone": "1800-123-0009"
+  },
+  {
+    "id": "AND",
+    "name": "Anand",
+    "nameHi": "आनंद",
+    "nameMr": "आनंद",
+    "code": "ANND",
+    "sequence": 10,
+    "coordinates": { "lat": 22.5645, "lng": 72.9289 },
+    "distanceFromBKC": 435,
+    "facilities": {
+      "waitingLounge": true,
+      "foodCourt": false,
+      "restroom": true,
+      "atm": true,
+      "wheelchairAssistance": true,
+      "baggageHelp": false,
+      "prayerRoom": false,
+      "pharmacy": false,
+      "wifi": true,
+      "chargingPoints": true,
+      "cloakroom": false,
+      "touristInfo": false
+    },
+    "parking": {
+      "available": true,
+      "capacity": 350,
+      "chargePerHour": 20,
+      "evCharging": false
+    },
+    "taxi": {
+      "uberAvailable": false,
+      "olaAvailable": true,
+      "prePaidTaxi": false,
+      "autoRickshaw": true
+    },
+    "platforms": [
+      { "number": 1, "length": 450, "side": "left" },
+      { "number": 2, "length": 450, "side": "right" }
+    ],
+    "address": "MAHSR Anand Station, Anand, Gujarat 388001",
+    "contactPhone": "1800-123-0010"
+  },
+  {
+    "id": "AMD",
+    "name": "Ahmedabad",
+    "nameHi": "अहमदाबाद",
+    "nameMr": "अहमदाबाद",
+    "code": "AMDV",
+    "sequence": 11,
+    "coordinates": { "lat": 23.0225, "lng": 72.5714 },
+    "distanceFromBKC": 508,
+    "facilities": {
+      "waitingLounge": true,
+      "foodCourt": true,
+      "restroom": true,
+      "atm": true,
+      "wheelchairAssistance": true,
+      "baggageHelp": true,
+      "prayerRoom": true,
+      "pharmacy": true,
+      "wifi": true,
+      "chargingPoints": true,
+      "cloakroom": true,
+      "touristInfo": true
+    },
+    "parking": {
+      "available": true,
+      "capacity": 1500,
+      "chargePerHour": 40,
+      "evCharging": true
+    },
+    "taxi": {
+      "uberAvailable": true,
+      "olaAvailable": true,
+      "prePaidTaxi": true,
+      "autoRickshaw": false
+    },
+    "platforms": [
+      { "number": 1, "length": 450, "side": "left" },
+      { "number": 2, "length": 450, "side": "right" }
+    ],
+    "address": "MAHSR Ahmedabad Station, Sabarmati, Ahmedabad, Gujarat 380005",
+    "contactPhone": "1800-123-0011"
+  },
+  {
+    "id": "SBT",
+    "name": "Sabarmati",
+    "nameHi": "साबरमती",
+    "nameMr": "साबरमती",
+    "code": "SBMT",
+    "sequence": 12,
+    "coordinates": { "lat": 23.0738, "lng": 72.5848 },
+    "distanceFromBKC": 515,
+    "facilities": {
+      "waitingLounge": true,
+      "foodCourt": true,
+      "restroom": true,
+      "atm": true,
+      "wheelchairAssistance": true,
+      "baggageHelp": true,
+      "prayerRoom": true,
+      "pharmacy": true,
+      "wifi": true,
+      "chargingPoints": true,
+      "cloakroom": true,
+      "touristInfo": true
+    },
+    "parking": {
+      "available": true,
+      "capacity": 1800,
+      "chargePerHour": 40,
+      "evCharging": true
+    },
+    "taxi": {
+      "uberAvailable": true,
+      "olaAvailable": true,
+      "prePaidTaxi": true,
+      "autoRickshaw": false
+    },
+    "platforms": [
+      { "number": 1, "length": 450, "side": "left" },
+      { "number": 2, "length": 450, "side": "right" }
+    ],
+    "address": "MAHSR Sabarmati Depot Station, Sabarmati, Ahmedabad, Gujarat 380019",
+    "contactPhone": "1800-123-0012"
+  }
+]

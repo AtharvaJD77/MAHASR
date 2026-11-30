@@ -1,0 +1,780 @@
+[
+  {
+    "trainNumber": "MAH-101",
+    "trainName": "MAHSR Rajdhani",
+    "type": "Express",
+    "direction": "UP",
+    "daysOfOperation": ["Mon","Tue","Wed","Thu","Fri","Sat","Sun"],
+    "totalDuration": "2h 07m",
+    "totalDurationMin": 127,
+    "coaches": ["E1","E2","B1","B2","B3","B4","B5","B6","B7","B8"],
+    "platformAssignments": {
+      "BKC": 1, "SRT": 2, "VDA": 1, "AMD": 2, "SBT": 1
+    },
+    "schedule": [
+      {
+        "stationId": "BKC",
+        "stationName": "Mumbai BKC",
+        "arrival": null,
+        "departure": "06:00",
+        "dayOffset": 0,
+        "platform": 1,
+        "halt": 0,
+        "distanceFromOrigin": 0
+      },
+      {
+        "stationId": "SRT",
+        "stationName": "Surat",
+        "arrival": "06:52",
+        "departure": "06:55",
+        "dayOffset": 0,
+        "platform": 2,
+        "halt": 3,
+        "distanceFromOrigin": 263
+      },
+      {
+        "stationId": "VDA",
+        "stationName": "Vadodara",
+        "arrival": "07:18",
+        "departure": "07:22",
+        "dayOffset": 0,
+        "platform": 1,
+        "halt": 4,
+        "distanceFromOrigin": 393
+      },
+      {
+        "stationId": "AMD",
+        "stationName": "Ahmedabad",
+        "arrival": "07:59",
+        "departure": "08:02",
+        "dayOffset": 0,
+        "platform": 2,
+        "halt": 3,
+        "distanceFromOrigin": 508
+      },
+      {
+        "stationId": "SBT",
+        "stationName": "Sabarmati",
+        "arrival": "08:07",
+        "departure": null,
+        "dayOffset": 0,
+        "platform": 1,
+        "halt": 0,
+        "distanceFromOrigin": 515
+      }
+    ],
+    "fares": {
+      "Executive": { "basePerKm": 3.5, "base": 1803 },
+      "Business": { "basePerKm": 2.0, "base": 1030 }
+    },
+    "amenities": ["Power Sockets", "WiFi", "Pantry Car", "Air Conditioning", "Dining Service"],
+    "availableSeats": { "Executive": 32, "Business": 148 },
+    "delayMinutes": 0
+  },
+  {
+    "trainNumber": "MAH-103",
+    "trainName": "MAHSR Shatabdi",
+    "type": "Express",
+    "direction": "UP",
+    "daysOfOperation": ["Mon","Tue","Wed","Thu","Fri","Sat","Sun"],
+    "totalDuration": "2h 25m",
+    "totalDurationMin": 145,
+    "coaches": ["E1","E2","B1","B2","B3","B4","B5","B6","B7","B8"],
+    "platformAssignments": {
+      "BKC": 2, "VIR": 1, "VPI": 2, "SRT": 1, "VDA": 2, "AMD": 1, "SBT": 2
+    },
+    "schedule": [
+      {
+        "stationId": "BKC",
+        "stationName": "Mumbai BKC",
+        "arrival": null,
+        "departure": "09:30",
+        "dayOffset": 0,
+        "platform": 2,
+        "halt": 0,
+        "distanceFromOrigin": 0
+      },
+      {
+        "stationId": "VIR",
+        "stationName": "Virar",
+        "arrival": "09:44",
+        "departure": "09:47",
+        "dayOffset": 0,
+        "platform": 1,
+        "halt": 3,
+        "distanceFromOrigin": 72
+      },
+      {
+        "stationId": "VPI",
+        "stationName": "Vapi",
+        "arrival": "10:00",
+        "departure": "10:03",
+        "dayOffset": 0,
+        "platform": 2,
+        "halt": 3,
+        "distanceFromOrigin": 152
+      },
+      {
+        "stationId": "SRT",
+        "stationName": "Surat",
+        "arrival": "10:21",
+        "departure": "10:25",
+        "dayOffset": 0,
+        "platform": 1,
+        "halt": 4,
+        "distanceFromOrigin": 263
+      },
+      {
+        "stationId": "VDA",
+        "stationName": "Vadodara",
+        "arrival": "10:49",
+        "departure": "10:53",
+        "dayOffset": 0,
+        "platform": 2,
+        "halt": 4,
+        "distanceFromOrigin": 393
+      },
+      {
+        "stationId": "AMD",
+        "stationName": "Ahmedabad",
+        "arrival": "11:30",
+        "departure": "11:33",
+        "dayOffset": 0,
+        "platform": 1,
+        "halt": 3,
+        "distanceFromOrigin": 508
+      },
+      {
+        "stationId": "SBT",
+        "stationName": "Sabarmati",
+        "arrival": "11:55",
+        "departure": null,
+        "dayOffset": 0,
+        "platform": 2,
+        "halt": 0,
+        "distanceFromOrigin": 515
+      }
+    ],
+    "fares": {
+      "Executive": { "basePerKm": 3.5, "base": 1803 },
+      "Business": { "basePerKm": 2.0, "base": 1030 }
+    },
+    "amenities": ["Power Sockets", "WiFi", "Pantry Car", "Air Conditioning"],
+    "availableSeats": { "Executive": 18, "Business": 95 },
+    "delayMinutes": 0
+  },
+  {
+    "trainNumber": "MAH-105",
+    "trainName": "MAHSR Rapid",
+    "type": "Rapid",
+    "direction": "UP",
+    "daysOfOperation": ["Mon","Tue","Wed","Thu","Fri","Sat","Sun"],
+    "totalDuration": "3h 00m",
+    "totalDurationMin": 180,
+    "coaches": ["E1","E2","B1","B2","B3","B4","B5","B6","B7","B8"],
+    "platformAssignments": {
+      "BKC": 1, "TNE": 2, "VIR": 1, "BSR": 2, "VPI": 1, "BLM": 2,
+      "SRT": 1, "BHR": 2, "VDA": 1, "AND": 2, "AMD": 1, "SBT": 2
+    },
+    "schedule": [
+      {
+        "stationId": "BKC",
+        "stationName": "Mumbai BKC",
+        "arrival": null,
+        "departure": "13:00",
+        "dayOffset": 0,
+        "platform": 1,
+        "halt": 0,
+        "distanceFromOrigin": 0
+      },
+      {
+        "stationId": "TNE",
+        "stationName": "Thane",
+        "arrival": "13:07",
+        "departure": "13:10",
+        "dayOffset": 0,
+        "platform": 2,
+        "halt": 3,
+        "distanceFromOrigin": 35
+      },
+      {
+        "stationId": "VIR",
+        "stationName": "Virar",
+        "arrival": "13:21",
+        "departure": "13:24",
+        "dayOffset": 0,
+        "platform": 1,
+        "halt": 3,
+        "distanceFromOrigin": 72
+      },
+      {
+        "stationId": "BSR",
+        "stationName": "Boisar",
+        "arrival": "13:35",
+        "departure": "13:38",
+        "dayOffset": 0,
+        "platform": 2,
+        "halt": 3,
+        "distanceFromOrigin": 111
+      },
+      {
+        "stationId": "VPI",
+        "stationName": "Vapi",
+        "arrival": "13:50",
+        "departure": "13:53",
+        "dayOffset": 0,
+        "platform": 1,
+        "halt": 3,
+        "distanceFromOrigin": 152
+      },
+      {
+        "stationId": "BLM",
+        "stationName": "Bilimora",
+        "arrival": "14:00",
+        "departure": "14:02",
+        "dayOffset": 0,
+        "platform": 2,
+        "halt": 2,
+        "distanceFromOrigin": 188
+      },
+      {
+        "stationId": "SRT",
+        "stationName": "Surat",
+        "arrival": "14:16",
+        "departure": "14:21",
+        "dayOffset": 0,
+        "platform": 1,
+        "halt": 5,
+        "distanceFromOrigin": 263
+      },
+      {
+        "stationId": "BHR",
+        "stationName": "Bharuch",
+        "arrival": "14:33",
+        "departure": "14:35",
+        "dayOffset": 0,
+        "platform": 2,
+        "halt": 2,
+        "distanceFromOrigin": 316
+      },
+      {
+        "stationId": "VDA",
+        "stationName": "Vadodara",
+        "arrival": "14:51",
+        "departure": "14:56",
+        "dayOffset": 0,
+        "platform": 1,
+        "halt": 5,
+        "distanceFromOrigin": 393
+      },
+      {
+        "stationId": "AND",
+        "stationName": "Anand",
+        "arrival": "15:05",
+        "departure": "15:07",
+        "dayOffset": 0,
+        "platform": 2,
+        "halt": 2,
+        "distanceFromOrigin": 435
+      },
+      {
+        "stationId": "AMD",
+        "stationName": "Ahmedabad",
+        "arrival": "15:52",
+        "departure": "15:57",
+        "dayOffset": 0,
+        "platform": 1,
+        "halt": 5,
+        "distanceFromOrigin": 508
+      },
+      {
+        "stationId": "SBT",
+        "stationName": "Sabarmati",
+        "arrival": "16:00",
+        "departure": null,
+        "dayOffset": 0,
+        "platform": 2,
+        "halt": 0,
+        "distanceFromOrigin": 515
+      }
+    ],
+    "fares": {
+      "Executive": { "basePerKm": 3.5, "base": 1803 },
+      "Business": { "basePerKm": 2.0, "base": 1030 }
+    },
+    "amenities": ["Power Sockets", "WiFi", "Pantry Car", "Air Conditioning"],
+    "availableSeats": { "Executive": 40, "Business": 172 },
+    "delayMinutes": 0
+  },
+  {
+    "trainNumber": "MAH-107",
+    "trainName": "MAHSR Evening Express",
+    "type": "Express",
+    "direction": "UP",
+    "daysOfOperation": ["Mon","Tue","Wed","Thu","Fri","Sat","Sun"],
+    "totalDuration": "2h 15m",
+    "totalDurationMin": 135,
+    "coaches": ["E1","E2","B1","B2","B3","B4","B5","B6","B7","B8"],
+    "platformAssignments": {
+      "BKC": 2, "TNE": 1, "SRT": 2, "VDA": 1, "AMD": 2, "SBT": 1
+    },
+    "schedule": [
+      {
+        "stationId": "BKC",
+        "stationName": "Mumbai BKC",
+        "arrival": null,
+        "departure": "17:30",
+        "dayOffset": 0,
+        "platform": 2,
+        "halt": 0,
+        "distanceFromOrigin": 0
+      },
+      {
+        "stationId": "TNE",
+        "stationName": "Thane",
+        "arrival": "17:37",
+        "departure": "17:40",
+        "dayOffset": 0,
+        "platform": 1,
+        "halt": 3,
+        "distanceFromOrigin": 35
+      },
+      {
+        "stationId": "SRT",
+        "stationName": "Surat",
+        "arrival": "18:21",
+        "departure": "18:25",
+        "dayOffset": 0,
+        "platform": 2,
+        "halt": 4,
+        "distanceFromOrigin": 263
+      },
+      {
+        "stationId": "VDA",
+        "stationName": "Vadodara",
+        "arrival": "18:49",
+        "departure": "18:53",
+        "dayOffset": 0,
+        "platform": 1,
+        "halt": 4,
+        "distanceFromOrigin": 393
+      },
+      {
+        "stationId": "AMD",
+        "stationName": "Ahmedabad",
+        "arrival": "19:30",
+        "departure": "19:33",
+        "dayOffset": 0,
+        "platform": 2,
+        "halt": 3,
+        "distanceFromOrigin": 508
+      },
+      {
+        "stationId": "SBT",
+        "stationName": "Sabarmati",
+        "arrival": "19:45",
+        "departure": null,
+        "dayOffset": 0,
+        "platform": 1,
+        "halt": 0,
+        "distanceFromOrigin": 515
+      }
+    ],
+    "fares": {
+      "Executive": { "basePerKm": 3.5, "base": 1803 },
+      "Business": { "basePerKm": 2.0, "base": 1030 }
+    },
+    "amenities": ["Power Sockets", "WiFi", "Pantry Car", "Air Conditioning"],
+    "availableSeats": { "Executive": 25, "Business": 112 },
+    "delayMinutes": 0
+  },
+  {
+    "trainNumber": "MAH-102",
+    "trainName": "MAHSR Rajdhani Return",
+    "type": "Express",
+    "direction": "DOWN",
+    "daysOfOperation": ["Mon","Tue","Wed","Thu","Fri","Sat","Sun"],
+    "totalDuration": "2h 07m",
+    "totalDurationMin": 127,
+    "coaches": ["E1","E2","B1","B2","B3","B4","B5","B6","B7","B8"],
+    "platformAssignments": {
+      "SBT": 2, "AMD": 1, "VDA": 2, "SRT": 1, "BKC": 2
+    },
+    "schedule": [
+      {
+        "stationId": "SBT",
+        "stationName": "Sabarmati",
+        "arrival": null,
+        "departure": "06:30",
+        "dayOffset": 0,
+        "platform": 2,
+        "halt": 0,
+        "distanceFromOrigin": 0
+      },
+      {
+        "stationId": "AMD",
+        "stationName": "Ahmedabad",
+        "arrival": "06:35",
+        "departure": "06:38",
+        "dayOffset": 0,
+        "platform": 1,
+        "halt": 3,
+        "distanceFromOrigin": 7
+      },
+      {
+        "stationId": "VDA",
+        "stationName": "Vadodara",
+        "arrival": "07:14",
+        "departure": "07:18",
+        "dayOffset": 0,
+        "platform": 2,
+        "halt": 4,
+        "distanceFromOrigin": 122
+      },
+      {
+        "stationId": "SRT",
+        "stationName": "Surat",
+        "arrival": "07:41",
+        "departure": "07:45",
+        "dayOffset": 0,
+        "platform": 1,
+        "halt": 4,
+        "distanceFromOrigin": 252
+      },
+      {
+        "stationId": "BKC",
+        "stationName": "Mumbai BKC",
+        "arrival": "08:37",
+        "departure": null,
+        "dayOffset": 0,
+        "platform": 2,
+        "halt": 0,
+        "distanceFromOrigin": 515
+      }
+    ],
+    "fares": {
+      "Executive": { "basePerKm": 3.5, "base": 1803 },
+      "Business": { "basePerKm": 2.0, "base": 1030 }
+    },
+    "amenities": ["Power Sockets", "WiFi", "Pantry Car", "Air Conditioning", "Dining Service"],
+    "availableSeats": { "Executive": 28, "Business": 160 },
+    "delayMinutes": 0
+  },
+  {
+    "trainNumber": "MAH-104",
+    "trainName": "MAHSR Shatabdi Return",
+    "type": "Express",
+    "direction": "DOWN",
+    "daysOfOperation": ["Mon","Tue","Wed","Thu","Fri","Sat","Sun"],
+    "totalDuration": "2h 25m",
+    "totalDurationMin": 145,
+    "coaches": ["E1","E2","B1","B2","B3","B4","B5","B6","B7","B8"],
+    "platformAssignments": {
+      "SBT": 1, "AMD": 2, "VDA": 1, "SRT": 2, "VPI": 1, "VIR": 2, "BKC": 1
+    },
+    "schedule": [
+      {
+        "stationId": "SBT",
+        "stationName": "Sabarmati",
+        "arrival": null,
+        "departure": "10:00",
+        "dayOffset": 0,
+        "platform": 1,
+        "halt": 0,
+        "distanceFromOrigin": 0
+      },
+      {
+        "stationId": "AMD",
+        "stationName": "Ahmedabad",
+        "arrival": "10:05",
+        "departure": "10:08",
+        "dayOffset": 0,
+        "platform": 2,
+        "halt": 3,
+        "distanceFromOrigin": 7
+      },
+      {
+        "stationId": "VDA",
+        "stationName": "Vadodara",
+        "arrival": "10:45",
+        "departure": "10:49",
+        "dayOffset": 0,
+        "platform": 1,
+        "halt": 4,
+        "distanceFromOrigin": 122
+      },
+      {
+        "stationId": "SRT",
+        "stationName": "Surat",
+        "arrival": "11:12",
+        "departure": "11:16",
+        "dayOffset": 0,
+        "platform": 2,
+        "halt": 4,
+        "distanceFromOrigin": 252
+      },
+      {
+        "stationId": "VPI",
+        "stationName": "Vapi",
+        "arrival": "11:30",
+        "departure": "11:33",
+        "dayOffset": 0,
+        "platform": 1,
+        "halt": 3,
+        "distanceFromOrigin": 363
+      },
+      {
+        "stationId": "VIR",
+        "stationName": "Virar",
+        "arrival": "11:46",
+        "departure": "11:49",
+        "dayOffset": 0,
+        "platform": 2,
+        "halt": 3,
+        "distanceFromOrigin": 443
+      },
+      {
+        "stationId": "BKC",
+        "stationName": "Mumbai BKC",
+        "arrival": "12:25",
+        "departure": null,
+        "dayOffset": 0,
+        "platform": 1,
+        "halt": 0,
+        "distanceFromOrigin": 515
+      }
+    ],
+    "fares": {
+      "Executive": { "basePerKm": 3.5, "base": 1803 },
+      "Business": { "basePerKm": 2.0, "base": 1030 }
+    },
+    "amenities": ["Power Sockets", "WiFi", "Pantry Car", "Air Conditioning"],
+    "availableSeats": { "Executive": 15, "Business": 88 },
+    "delayMinutes": 0
+  },
+  {
+    "trainNumber": "MAH-106",
+    "trainName": "MAHSR Rapid Return",
+    "type": "Rapid",
+    "direction": "DOWN",
+    "daysOfOperation": ["Mon","Tue","Wed","Thu","Fri","Sat","Sun"],
+    "totalDuration": "3h 00m",
+    "totalDurationMin": 180,
+    "coaches": ["E1","E2","B1","B2","B3","B4","B5","B6","B7","B8"],
+    "platformAssignments": {
+      "SBT": 2, "AMD": 1, "AND": 2, "VDA": 1, "BHR": 2, "SRT": 1,
+      "BLM": 2, "VPI": 1, "BSR": 2, "VIR": 1, "TNE": 2, "BKC": 1
+    },
+    "schedule": [
+      {
+        "stationId": "SBT",
+        "stationName": "Sabarmati",
+        "arrival": null,
+        "departure": "14:30",
+        "dayOffset": 0,
+        "platform": 2,
+        "halt": 0,
+        "distanceFromOrigin": 0
+      },
+      {
+        "stationId": "AMD",
+        "stationName": "Ahmedabad",
+        "arrival": "14:35",
+        "departure": "14:40",
+        "dayOffset": 0,
+        "platform": 1,
+        "halt": 5,
+        "distanceFromOrigin": 7
+      },
+      {
+        "stationId": "AND",
+        "stationName": "Anand",
+        "arrival": "14:58",
+        "departure": "15:00",
+        "dayOffset": 0,
+        "platform": 2,
+        "halt": 2,
+        "distanceFromOrigin": 80
+      },
+      {
+        "stationId": "VDA",
+        "stationName": "Vadodara",
+        "arrival": "15:09",
+        "departure": "15:14",
+        "dayOffset": 0,
+        "platform": 1,
+        "halt": 5,
+        "distanceFromOrigin": 122
+      },
+      {
+        "stationId": "BHR",
+        "stationName": "Bharuch",
+        "arrival": "15:30",
+        "departure": "15:32",
+        "dayOffset": 0,
+        "platform": 2,
+        "halt": 2,
+        "distanceFromOrigin": 199
+      },
+      {
+        "stationId": "SRT",
+        "stationName": "Surat",
+        "arrival": "15:44",
+        "departure": "15:49",
+        "dayOffset": 0,
+        "platform": 1,
+        "halt": 5,
+        "distanceFromOrigin": 252
+      },
+      {
+        "stationId": "BLM",
+        "stationName": "Bilimora",
+        "arrival": "16:03",
+        "departure": "16:05",
+        "dayOffset": 0,
+        "platform": 2,
+        "halt": 2,
+        "distanceFromOrigin": 327
+      },
+      {
+        "stationId": "VPI",
+        "stationName": "Vapi",
+        "arrival": "16:12",
+        "departure": "16:15",
+        "dayOffset": 0,
+        "platform": 1,
+        "halt": 3,
+        "distanceFromOrigin": 363
+      },
+      {
+        "stationId": "BSR",
+        "stationName": "Boisar",
+        "arrival": "16:27",
+        "departure": "16:29",
+        "dayOffset": 0,
+        "platform": 2,
+        "halt": 2,
+        "distanceFromOrigin": 404
+      },
+      {
+        "stationId": "VIR",
+        "stationName": "Virar",
+        "arrival": "16:41",
+        "departure": "16:44",
+        "dayOffset": 0,
+        "platform": 1,
+        "halt": 3,
+        "distanceFromOrigin": 443
+      },
+      {
+        "stationId": "TNE",
+        "stationName": "Thane",
+        "arrival": "17:21",
+        "departure": "17:23",
+        "dayOffset": 0,
+        "platform": 2,
+        "halt": 2,
+        "distanceFromOrigin": 480
+      },
+      {
+        "stationId": "BKC",
+        "stationName": "Mumbai BKC",
+        "arrival": "17:30",
+        "departure": null,
+        "dayOffset": 0,
+        "platform": 1,
+        "halt": 0,
+        "distanceFromOrigin": 515
+      }
+    ],
+    "fares": {
+      "Executive": { "basePerKm": 3.5, "base": 1803 },
+      "Business": { "basePerKm": 2.0, "base": 1030 }
+    },
+    "amenities": ["Power Sockets", "WiFi", "Pantry Car", "Air Conditioning"],
+    "availableSeats": { "Executive": 38, "Business": 165 },
+    "delayMinutes": 0
+  },
+  {
+    "trainNumber": "MAH-108",
+    "trainName": "MAHSR Night Express",
+    "type": "Express",
+    "direction": "DOWN",
+    "daysOfOperation": ["Mon","Tue","Wed","Thu","Fri","Sat","Sun"],
+    "totalDuration": "2h 20m",
+    "totalDurationMin": 140,
+    "coaches": ["E1","E2","B1","B2","B3","B4","B5","B6","B7","B8"],
+    "platformAssignments": {
+      "SBT": 1, "AMD": 2, "VDA": 1, "SRT": 2, "TNE": 1, "BKC": 2
+    },
+    "schedule": [
+      {
+        "stationId": "SBT",
+        "stationName": "Sabarmati",
+        "arrival": null,
+        "departure": "19:00",
+        "dayOffset": 0,
+        "platform": 1,
+        "halt": 0,
+        "distanceFromOrigin": 0
+      },
+      {
+        "stationId": "AMD",
+        "stationName": "Ahmedabad",
+        "arrival": "19:05",
+        "departure": "19:08",
+        "dayOffset": 0,
+        "platform": 2,
+        "halt": 3,
+        "distanceFromOrigin": 7
+      },
+      {
+        "stationId": "VDA",
+        "stationName": "Vadodara",
+        "arrival": "19:45",
+        "departure": "19:49",
+        "dayOffset": 0,
+        "platform": 1,
+        "halt": 4,
+        "distanceFromOrigin": 122
+      },
+      {
+        "stationId": "SRT",
+        "stationName": "Surat",
+        "arrival": "20:12",
+        "departure": "20:16",
+        "dayOffset": 0,
+        "platform": 2,
+        "halt": 4,
+        "distanceFromOrigin": 252
+      },
+      {
+        "stationId": "TNE",
+        "stationName": "Thane",
+        "arrival": "21:04",
+        "departure": "21:07",
+        "dayOffset": 0,
+        "platform": 1,
+        "halt": 3,
+        "distanceFromOrigin": 480
+      },
+      {
+        "stationId": "BKC",
+        "stationName": "Mumbai BKC",
+        "arrival": "21:20",
+        "departure": null,
+        "dayOffset": 0,
+        "platform": 2,
+        "halt": 0,
+        "distanceFromOrigin": 515
+      }
+    ],
+    "fares": {
+      "Executive": { "basePerKm": 3.5, "base": 1803 },
+      "Business": { "basePerKm": 2.0, "base": 1030 }
+    },
+    "amenities": ["Power Sockets", "WiFi", "Pantry Car", "Air Conditioning"],
+    "availableSeats": { "Executive": 22, "Business": 130 },
+    "delayMinutes": 0
+  }
+]

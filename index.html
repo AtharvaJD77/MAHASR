@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0B2A4A">
+  <title>MAHSR Connect – One Journey. One Platform.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="app-shell">
+    <!-- Phone frame wrapper (desktop only) -->
+    <div id="phone-frame">
+      
+      <!-- TOP STATUS BAR (simulated phone status) -->
+      <div id="status-bar">
+        <span id="sim-time">12:00</span>
+        <span>MAHSR Connect</span>
+        <span>🔋 85%</span>
+      </div>
+      
+      <!-- JOURNEY STEPPER -->
+      <div id="journey-stepper" class="hidden">
+        <div class="stepper-steps">
+          <div class="step" data-step="plan"><span class="step-dot"></span><span class="step-label" data-i18n="step.plan">Plan</span></div>
+          <div class="step-line"></div>
+          <div class="step" data-step="book"><span class="step-dot"></span><span class="step-label" data-i18n="step.book">Book</span></div>
+          <div class="step-line"></div>
+          <div class="step" data-step="navigate"><span class="step-dot"></span><span class="step-label" data-i18n="step.navigate">Navigate</span></div>
+          <div class="step-line"></div>
+          <div class="step" data-step="board"><span class="step-dot"></span><span class="step-label" data-i18n="step.board">Board</span></div>
+          <div class="step-line"></div>
+          <div class="step" data-step="travel"><span class="step-dot"></span><span class="step-label" data-i18n="step.travel">Travel</span></div>
+          <div class="step-line"></div>
+          <div class="step" data-step="arrive"><span class="step-dot"></span><span class="step-label" data-i18n="step.arrive">Arrive</span></div>
+        </div>
+      </div>
+      
+      <!-- NOTIFICATION TOAST -->
+      <div id="toast-container"></div>
+      
+      <!-- SCREENS CONTAINER -->
+      <div id="screens-container">
+        
+        <!-- SPLASH SCREEN -->
+        <div id="screen-splash" data-screen="splash" class="screen active">
+          <div class="splash-content">
+            <div class="splash-logo">
+              <div class="logo-icon">
+                <svg viewBox="0 0 60 40" xmlns="http://www.w3.org/2000/svg">
+                  <!-- Train SVG -->
+                  <rect x="2" y="12" width="56" height="20" rx="4" fill="#F28C28"/>
+                  <rect x="6" y="8" width="40" height="14" rx="3" fill="#0B2A4A"/>
+                  <circle cx="12" cy="34" r="4" fill="#0B2A4A"/>
+                  <circle cx="48" cy="34" r="4" fill="#0B2A4A"/>
+                  <rect x="10" y="12" width="8" height="6" rx="1" fill="white" opacity="0.8"/>
+                  <rect x="22" y="12" width="8" height="6" rx="1" fill="white" opacity="0.8"/>
+                  <rect x="34" y="12" width="8" height="6" rx="1" fill="white" opacity="0.8"/>
+                </svg>
+              </div>
+              <h1 class="app-name">MAHSR Connect</h1>
+              <p class="tagline" data-i18n="splash.tagline">One Journey. One Platform.</p>
+            </div>
+            <div class="splash-features">
+              <div class="splash-feature"><span class="feature-icon">🎯</span><span data-i18n="splash.feature1">Plan &amp; Book in seconds</span></div>
+              <div class="splash-feature"><span class="feature-icon">🗺️</span><span data-i18n="splash.feature2">Step-by-step navigation</span></div>
+              <div class="splash-feature"><span class="feature-icon">🔔</span><span data-i18n="splash.feature3">Smart real-time alerts</span></div>
+            </div>
+            <button class="btn-primary btn-full" id="btn-get-started" data-i18n="splash.getStarted">Get Started</button>
+            <div class="lang-switcher-splash">
+              <button class="lang-btn active" data-lang="en">EN</button>
+              <button class="lang-btn" data-lang="hi">हि</button>
+              <button class="lang-btn" data-lang="mr">म</button>
+            </div>
+          </div>
+        </div>
+        
+        <!-- HOME SCREEN -->
+        <div id="screen-home" data-screen="home" class="screen">
+          <div class="screen-header">
+            <h2 class="screen-title" data-i18n="home.title">Plan Your Journey</h2>
+            <div class="header-actions">
+              <button class="icon-btn" id="btn-notifications-home" title="Notifications">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+                <span class="notif-badge hidden">0</span>
+              </button>
+              <div class="lang-switcher-mini">
+                <button class="lang-btn-mini" data-lang="en">EN</button>
+                <button class="lang-btn-mini" data-lang="hi">हि</button>
+                <button class="lang-btn-mini" data-lang="mr">म</button>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Search Card -->
+          <div class="search-card card">
+            <div class="form-row swap-row">
+              <div class="form-group flex-1">
+                <label data-i18n="home.from">From</label>
+                <select id="select-from" class="form-control">
+                  <option value="" data-i18n="home.selectStation">Select Station</option>
+                </select>
+              </div>
+              <button class="swap-btn" id="btn-swap-stations" title="Swap stations">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 16V4m0 0L3 8m4-4 4 4"/><path d="M17 8v12m0 0 4-4m-4 4-4-4"/></svg>
+              </button>
+              <div class="form-group flex-1">
+                <label data-i18n="home.to">To</label>
+                <select id="select-to" class="form-control">
+                  <option value="" data-i18n="home.selectStation">Select Station</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group flex-1">
+                <label data-i18n="home.date">Date</label>
+                <input type="date" id="input-date" class="form-control">
+              </div>
+              <div class="form-group" style="width:110px">
+                <label data-i18n="home.passengers">Passengers</label>
+                <div class="counter-control">
+                  <button class="counter-btn" id="btn-pax-minus">-</button>
+                  <span id="pax-count">1</span>
+                  <button class="counter-btn" id="btn-pax-plus">+</button>
+                </div>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group flex-1">
+                <label data-i18n="home.class">Class</label>
+                <select id="select-class" class="form-control">
+                  <option value="Executive" data-i18n="class.executive">Executive</option>
+                  <option value="Business" data-i18n="class.business">Business</option>
+                </select>
+              </div>
+            </div>
+            <button class="btn-primary btn-full" id="btn-search-trains" data-i18n="home.search">🔍 Search Trains</button>
+          </div>
+          
+          <!-- Quick actions -->
+          <div class="quick-actions">
+            <div class="quick-action-title" data-i18n="home.quickActions">Quick Actions</div>
+            <div class="quick-action-grid">
+              <button class="quick-action-card" onclick="App.navigate('my-ticket')">
+                <span class="qa-icon">🎫</span>
+                <span data-i18n="nav.myTicket">My Ticket</span>
+              </button>
+              <button class="quick-action-card" onclick="App.navigate('live-status')">
+                <span class="qa-icon">📍</span>
+                <span data-i18n="home.liveStatus">Live Status</span>
+              </button>
+              <button class="quick-action-card" onclick="App.navigate('station-nav')">
+                <span class="qa-icon">🗺️</span>
+                <span data-i18n="nav.navigate">Navigate</span>
+              </button>
+              <button class="quick-action-card" onclick="App.navigate('help')">
+                <span class="qa-icon">❓</span>
+                <span data-i18n="nav.help">Help</span>
+              </button>
+            </div>
+          </div>
+        </div>
+        
+        <!-- RESULTS SCREEN -->
+        <div id="screen-results" data-screen="results" class="screen">
+          <div class="screen-header with-back">
+            <button class="back-btn" onclick="App.navigate('home')">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 12H5m0 0 7 7m-7-7 7-7"/></svg>
+            </button>
+            <h2 class="screen-title" data-i18n="results.title">Available Trains</h2>
+            <div class="sort-btn-wrap">
+              <select id="sort-trains" class="sort-select">
+                <option value="earliest" data-i18n="results.sortEarliest">Earliest</option>
+                <option value="fastest" data-i18n="results.sortFastest">Fastest</option>
+                <option value="cheapest" data-i18n="results.sortCheapest">Cheapest</option>
+              </select>
+            </div>
+          </div>
+          <div class="route-summary-bar">
+            <span id="result-from-label"></span>
+            <svg viewBox="0 0 24 24" width="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14m-7-7 7 7-7 7"/></svg>
+            <span id="result-to-label"></span>
+            <span id="result-date-label" class="result-date"></span>
+          </div>
+          <div id="trains-list" class="trains-list">
+            <!-- Train cards injected by JS -->
+            <div class="loading-state" id="trains-loading">
+              <div class="spinner"></div>
+              <p data-i18n="results.loading">Searching trains...</p>
+            </div>
+          </div>
+        </div>
+        
+        <!-- SEAT BOOKING SCREEN -->
+        <div id="screen-seat-booking" data-screen="seat-booking" class="screen">
+          <div class="screen-header with-back">
+            <button class="back-btn" onclick="App.navigate('results')">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 12H5m0 0 7 7m-7-7 7-7"/></svg>
+            </button>
+            <h2 class="screen-title" data-i18n="booking.selectSeat">Select Seats</h2>
+          </div>
+          <div class="seat-booking-info card compact-card">
+            <div id="booking-train-info"></div>
+          </div>
+          <div class="coach-selector-wrap">
+            <p class="section-label" data-i18n="booking.selectCoach">Select Coach</p>
+            <div id="coach-selector" class="coach-selector"></div>
+          </div>
+          <div class="seat-legend">
+            <div class="legend-item"><span class="legend-dot available"></span><span data-i18n="seat.available">Available</span></div>
+            <div class="legend-item"><span class="legend-dot booked"></span><span data-i18n="seat.booked">Booked</span></div>
+            <div class="legend-item"><span class="legend-dot selected"></span><span data-i18n="seat.selected">Selected</span></div>
+            <div class="legend-item"><span class="legend-dot accessible"></span><span data-i18n="seat.accessible">Accessible</span></div>
+          </div>
+          <div class="seat-map-container">
+            <div class="seat-map-header">
+              <span class="window-label" data-i18n="seat.window">Window</span>
+              <span></span>
+              <span class="aisle-label" data-i18n="seat.aisle">Aisle</span>
+              <span class="aisle-label" data-i18n="seat.aisle">Aisle</span>
+              <span></span>
+              <span class="window-label" data-i18n="seat.window">Window</span>
+            </div>
+            <div id="seat-map" class="seat-map"></div>
+          </div>
+          <div class="selection-summary card compact-card">
+            <span id="selected-seats-label" data-i18n="seat.noneSelected">No seats selected</span>
+            <button class="btn-primary" id="btn-proceed-to-details" disabled data-i18n="booking.proceed">Proceed</button>
+          </div>
+        </div>
+        
+        <!-- PASSENGER DETAILS SCREEN -->
+        <div id="screen-passenger-details" data-screen="passenger-details" class="screen">
+          <div class="screen-header with-back">
+            <button class="back-btn" onclick="App.navigate('seat-booking')">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 12H5m0 0 7 7m-7-7 7-7"/></svg>
+            </button>
+            <h2 class="screen-title" data-i18n="details.title">Passenger Details</h2>
+          </div>
+          <div id="passenger-forms-container" class="passenger-forms"></div>
+          <div class="contact-form card">
+            <h3 data-i18n="details.contact">Contact Details</h3>
+            <div class="form-group">
+              <label data-i18n="details.phone">Mobile Number</label>
+              <input type="tel" id="contact-phone" class="form-control" placeholder="+91 XXXXX XXXXX" maxlength="13">
+            </div>
+            <div class="form-group">
+              <label data-i18n="details.email">Email (optional)</label>
+              <input type="email" id="contact-email" class="form-control" placeholder="your@email.com">
+            </div>
+          </div>
+          <button class="btn-primary btn-full btn-bottom" id="btn-proceed-payment" data-i18n="details.continue">Continue to Payment</button>
+        </div>
+        
+        <!-- PAYMENT SCREEN -->
+        <div id="screen-payment" data-screen="payment" class="screen">
+          <div class="screen-header with-back">
+            <button class="back-btn" onclick="App.navigate('passenger-details')">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 12H5m0 0 7 7m-7-7 7-7"/></svg>
+            </button>
+            <h2 class="screen-title" data-i18n="payment.title">Fare Summary</h2>
+          </div>
+          <div id="fare-summary" class="card fare-card"></div>
+          <div class="payment-methods card">
+            <h3 data-i18n="payment.payWith">Pay With</h3>
+            <div class="payment-options">
+              <label class="payment-option selected"><input type="radio" name="payment" value="upi" checked><span class="pm-icon">📱</span><span>UPI</span></label>
+              <label class="payment-option"><input type="radio" name="payment" value="card"><span class="pm-icon">💳</span><span data-i18n="payment.card">Card</span></label>
+              <label class="payment-option"><input type="radio" name="payment" value="netbanking"><span class="pm-icon">🏦</span><span data-i18n="payment.netbanking">Net Banking</span></label>
+            </div>
+          </div>
+          <div id="payment-processing" class="payment-processing hidden">
+            <div class="spinner"></div>
+            <p data-i18n="payment.processing">Processing payment...</p>
+          </div>
+          <div class="secure-note">
+            <svg viewBox="0 0 24 24" width="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            <span data-i18n="payment.secure">Secured by MAHSR Payment Gateway (Demo)</span>
+          </div>
+          <button class="btn-primary btn-full btn-bottom" id="btn-pay-now" data-i18n="payment.payNow">Pay Now</button>
+        </div>
+        
+        <!-- CONFIRMATION SCREEN -->
+        <div id="screen-confirmation" data-screen="confirmation" class="screen">
+          <div class="confirmation-header">
+            <div class="success-icon">✓</div>
+            <h2 data-i18n="confirm.title">Booking Confirmed!</h2>
+            <p id="pnr-display" class="pnr-text"></p>
+          </div>
+          <div id="ticket-card" class="ticket-card">
+            <div class="ticket-header">
+              <span class="ticket-logo">🚄 MAHSR Connect</span>
+              <span class="ticket-class-badge" id="ticket-class-badge"></span>
+            </div>
+            <div class="ticket-route">
+              <div class="ticket-station">
+                <span class="t-time" id="t-dep-time"></span>
+                <span class="t-station" id="t-from-station"></span>
+              </div>
+              <div class="ticket-arrow">
+                <svg viewBox="0 0 60 10" width="60"><path d="M0 5h55m-5-4 5 4-5 4" stroke="#0B2A4A" stroke-width="1.5" fill="none"/></svg>
+                <span class="t-duration" id="t-duration"></span>
+              </div>
+              <div class="ticket-station">
+                <span class="t-time" id="t-arr-time"></span>
+                <span class="t-station" id="t-to-station"></span>
+              </div>
+            </div>
+            <div class="ticket-details-grid">
+              <div class="t-detail"><label data-i18n="ticket.train">Train</label><span id="t-train-name"></span></div>
+              <div class="t-detail"><label data-i18n="ticket.coach">Coach</label><span id="t-coach"></span></div>
+              <div class="t-detail"><label data-i18n="ticket.seats">Seats</label><span id="t-seats"></span></div>
+              <div class="t-detail"><label data-i18n="ticket.date">Date</label><span id="t-date"></span></div>
+              <div class="t-detail"><label data-i18n="ticket.passengers">Passengers</label><span id="t-passengers"></span></div>
+              <div class="t-detail"><label data-i18n="ticket.platform">Platform</label><span id="t-platform"></span></div>
+            </div>
+            <div class="ticket-qr-wrap">
+              <div id="ticket-qr"></div>
+              <p class="qr-hint" data-i18n="ticket.qrHint">Scan at station gates</p>
+            </div>
+            <div class="ticket-dashed-sep"></div>
+            <div class="ticket-pnr"><span data-i18n="ticket.pnr">PNR:</span> <strong id="t-pnr"></strong></div>
+          </div>
+          <div class="confirmation-actions">
+            <button class="btn-secondary" onclick="App.startJourney()" data-i18n="confirm.startJourney">Start Journey Experience</button>
+            <button class="btn-outline" onclick="App.navigate('my-ticket')" data-i18n="confirm.viewTicket">View My Ticket</button>
+          </div>
+        </div>
+        
+        <!-- MY TICKET SCREEN -->
+        <div id="screen-my-ticket" data-screen="my-ticket" class="screen">
+          <div class="screen-header">
+            <h2 class="screen-title" data-i18n="nav.myTicket">My Ticket</h2>
+          </div>
+          <div id="my-ticket-content">
+            <div class="empty-state" id="no-ticket-state">
+              <div class="empty-icon">🎫</div>
+              <h3 data-i18n="ticket.noTicket">No ticket booked yet</h3>
+              <p data-i18n="ticket.bookFirst">Search and book a train to see your ticket here.</p>
+              <button class="btn-primary" onclick="App.navigate('home')" data-i18n="ticket.bookNow">Book Now</button>
+            </div>
+            <div id="saved-ticket-wrap" class="hidden"></div>
+          </div>
+          <div id="journey-actions" class="journey-actions hidden">
+            <button class="journey-action-btn" onclick="App.navigate('live-status')">
+              <span>📍</span><span data-i18n="home.liveStatus">Live Status</span>
+            </button>
+            <button class="journey-action-btn" onclick="App.navigate('platform')">
+              <span>🚉</span><span data-i18n="nav.platform">Platform</span>
+            </button>
+            <button class="journey-action-btn" onclick="App.navigate('station-nav')">
+              <span>🗺️</span><span data-i18n="nav.navigate">Navigate</span>
+            </button>
+          </div>
+        </div>
+        
+        <!-- LIVE STATUS SCREEN -->
+        <div id="screen-live-status" data-screen="live-status" class="screen">
+          <div class="screen-header with-back">
+            <button class="back-btn" id="live-status-back-btn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 12H5m0 0 7 7m-7-7 7-7"/></svg>
+            </button>
+            <h2 class="screen-title" data-i18n="live.title">Live Train Status</h2>
+          </div>
+          <div id="live-status-banner" class="status-banner card">
+            <div class="status-banner-row">
+              <div class="sb-item"><label data-i18n="live.trainNo">Train</label><span id="live-train-no"></span></div>
+              <div class="sb-item"><label data-i18n="live.speed">Speed</label><span id="live-speed">0 km/h</span></div>
+              <div class="sb-item"><label data-i18n="live.delay">Delay</label><span id="live-delay-badge" class="delay-badge">On Time</span></div>
+            </div>
+          </div>
+          <div id="delay-prediction-card" class="card delay-card">
+            <h3 data-i18n="live.delayPrediction">Delay Prediction</h3>
+            <div class="delay-risk-row">
+              <span data-i18n="live.riskLevel">Risk Level:</span>
+              <span id="delay-risk-badge" class="risk-badge risk-low">Low</span>
+            </div>
+            <p id="delay-prediction-text" class="delay-prediction-text"></p>
+            <canvas id="delay-chart" height="80"></canvas>
+          </div>
+          <div class="live-timeline-wrap">
+            <div id="live-timeline" class="live-timeline">
+              <!-- Station stops injected by JS -->
+            </div>
+          </div>
+        </div>
+        
+        <!-- PLATFORM SCREEN -->
+        <div id="screen-platform" data-screen="platform" class="screen">
+          <div class="screen-header with-back">
+            <button class="back-btn" id="platform-back-btn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 12H5m0 0 7 7m-7-7 7-7"/></svg>
+            </button>
+            <h2 class="screen-title" data-i18n="platform.title">Platform &amp; Boarding</h2>
+          </div>
+          <div id="platform-info-card" class="card platform-card">
+            <!-- Platform info injected by JS -->
+          </div>
+          <div class="platform-diagram-wrap card">
+            <h3 data-i18n="platform.coachPosition">Coach Position on Platform</h3>
+            <div id="platform-diagram" class="platform-diagram"></div>
+          </div>
+          <div id="boarding-status-card" class="card boarding-card">
+            <div id="boarding-status-display"></div>
+          </div>
+          <button class="btn-primary btn-full" id="btn-boarded" data-i18n="platform.boarded">I Have Boarded ✓</button>
+        </div>
+        
+        <!-- STATION NAVIGATION SCREEN -->
+        <div id="screen-station-nav" data-screen="station-nav" class="screen">
+          <div class="screen-header with-back">
+            <button class="back-btn" id="station-nav-back-btn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 12H5m0 0 7 7m-7-7 7-7"/></svg>
+            </button>
+            <h2 class="screen-title" data-i18n="nav.stationNav">Station Navigation</h2>
+          </div>
+          <div class="nav-tabs">
+            <button class="nav-tab active" data-tab="guide" data-i18n="stationNav.guide">Guide</button>
+            <button class="nav-tab" data-tab="facilities" data-i18n="stationNav.facilities">Facilities</button>
+            <button class="nav-tab" data-tab="transport" data-i18n="stationNav.transport">Transport</button>
+            <button class="nav-tab" data-tab="accessibility" data-i18n="stationNav.accessibility">Access</button>
+          </div>
+          <div id="tab-guide" class="tab-content active">
+            <div id="station-guide-steps" class="guide-steps"></div>
+          </div>
+          <div id="tab-facilities" class="tab-content">
+            <div id="facilities-list" class="facilities-grid"></div>
+          </div>
+          <div id="tab-transport" class="tab-content">
+            <div id="transport-info" class="transport-info"></div>
+          </div>
+          <div id="tab-accessibility" class="tab-content">
+            <div id="accessibility-info" class="accessibility-info"></div>
+          </div>
+        </div>
+        
+        <!-- JOURNEY MODE SCREEN -->
+        <div id="screen-journey-mode" data-screen="journey-mode" class="screen journey-screen">
+          <div class="journey-header">
+            <h2 data-i18n="journey.title">Journey Mode</h2>
+            <div class="journey-header-info">
+              <span id="jm-train-info" class="jm-train"></span>
+            </div>
+          </div>
+          <div class="journey-cards">
+            <div class="journey-main-card card">
+              <div class="jm-current">
+                <div class="jm-label" data-i18n="journey.currentLocation">Current Location</div>
+                <div class="jm-location" id="jm-current-location">--</div>
+                <div class="jm-speed" id="jm-speed">-- km/h</div>
+              </div>
+              <div class="jm-progress-bar-wrap">
+                <div class="jm-progress-label">
+                  <span id="jm-from-label"></span>
+                  <span id="jm-to-label"></span>
+                </div>
+                <div class="jm-progress-bar"><div id="jm-progress-fill" class="jm-progress-fill"></div></div>
+                <div class="jm-progress-label">
+                  <span id="jm-elapsed-time"></span>
+                  <span id="jm-remaining-time"></span>
+                </div>
+              </div>
+              <div class="jm-next-station">
+                <span class="jm-label" data-i18n="journey.nextStation">Next Station</span>
+                <span id="jm-next-station" class="jm-next-val">--</span>
+                <span id="jm-eta" class="jm-eta-val"></span>
+              </div>
+            </div>
+            <div class="journey-secondary-cards">
+              <div class="card jm-mini-card">
+                <span class="jm-label" data-i18n="journey.coach">Coach</span>
+                <span class="jm-mini-val" id="jm-coach">--</span>
+              </div>
+              <div class="card jm-mini-card">
+                <span class="jm-label" data-i18n="journey.seat">Seat</span>
+                <span class="jm-mini-val" id="jm-seat">--</span>
+              </div>
+              <div class="card jm-mini-card">
+                <span class="jm-label" data-i18n="journey.destination">Destination</span>
+                <span class="jm-mini-val" id="jm-destination">--</span>
+              </div>
+              <div class="card jm-mini-card">
+                <span class="jm-label" data-i18n="journey.eta">ETA</span>
+                <span class="jm-mini-val" id="jm-dest-eta">--</span>
+              </div>
+            </div>
+            <div class="card jm-notif-card">
+              <h3 data-i18n="journey.recentUpdates">Recent Updates</h3>
+              <div id="jm-recent-notifs" class="jm-notifs-list"></div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- NOTIFICATIONS SCREEN -->
+        <div id="screen-notifications" data-screen="notifications" class="screen">
+          <div class="screen-header with-back">
+            <button class="back-btn" onclick="App.goBack()">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 12H5m0 0 7 7m-7-7 7-7"/></svg>
+            </button>
+            <h2 class="screen-title" data-i18n="notif.title">Notifications</h2>
+            <button class="text-btn" id="btn-clear-notifs" data-i18n="notif.clearAll">Clear All</button>
+          </div>
+          <div id="notifications-list" class="notifications-list">
+            <div class="empty-state">
+              <div class="empty-icon">🔔</div>
+              <h3 data-i18n="notif.empty">No notifications yet</h3>
+            </div>
+          </div>
+        </div>
+        
+        <!-- HELP SCREEN -->
+        <div id="screen-help" data-screen="help" class="screen">
+          <div class="screen-header">
+            <h2 class="screen-title" data-i18n="nav.help">Help &amp; Information</h2>
+          </div>
+          <div class="help-sections">
+            <div class="card help-card">
+              <h3 data-i18n="help.whyMahsr">Why MAHSR Connect?</h3>
+              <div class="comparison-table-wrap">
+                <table class="comparison-table">
+                  <thead>
+                    <tr>
+                      <th data-i18n="help.feature">Feature</th>
+                      <th data-i18n="help.today">Today</th>
+                      <th class="mahsr-col">MAHSR Connect</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr><td data-i18n="help.c1">Booking</td><td data-i18n="help.c1t">Multiple websites</td><td class="mahsr-col">✅ One app</td></tr>
+                    <tr><td data-i18n="help.c2">Train Status</td><td data-i18n="help.c2t">Separate app</td><td class="mahsr-col">✅ Integrated live</td></tr>
+                    <tr><td data-i18n="help.c3">Station Guide</td><td data-i18n="help.c3t">Not available</td><td class="mahsr-col">✅ Step-by-step</td></tr>
+                    <tr><td data-i18n="help.c4">Delay Alerts</td><td data-i18n="help.c4t">No prediction</td><td class="mahsr-col">✅ AI-predicted</td></tr>
+                    <tr><td data-i18n="help.c5">Languages</td><td data-i18n="help.c5t">English only</td><td class="mahsr-col">✅ EN + हि + म</td></tr>
+                    <tr><td data-i18n="help.c6">Accessibility</td><td data-i18n="help.c6t">Limited</td><td class="mahsr-col">✅ Wheelchair + more</td></tr>
+                    <tr><td data-i18n="help.c7">Notifications</td><td data-i18n="help.c7t">SMS only</td><td class="mahsr-col">✅ Smart in-app</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+            <div class="card help-card">
+              <h3 data-i18n="help.contact">Contact &amp; Support</h3>
+              <div class="contact-items">
+                <div class="contact-item"><span>📞</span><span>1800-123-MAHSR (Demo)</span></div>
+                <div class="contact-item"><span>✉️</span><span>support@mahsrconnect.demo</span></div>
+                <div class="contact-item"><span>🌐</span><span>www.mahsrconnect.demo</span></div>
+              </div>
+            </div>
+            <div class="card help-card">
+              <h3 data-i18n="help.emergency">Emergency Services</h3>
+              <div class="emergency-btns">
+                <button class="emergency-btn" onclick="App.showToast('Emergency services alerted (Demo)', 'warning')">🆘 <span data-i18n="help.emergency.train">Train Emergency</span></button>
+                <button class="emergency-btn" onclick="App.showToast('Medical help requested (Demo)', 'warning')">🏥 <span data-i18n="help.emergency.medical">Medical Help</span></button>
+              </div>
+            </div>
+            <div class="app-version">
+              <p>MAHSR Connect v1.0.0 · Prototype</p>
+              <p>NavUtkarsh × Leo Club Hackathon 2026</p>
+              <p data-i18n="help.simNote">All data is simulated for demonstration purposes.</p>
+            </div>
+          </div>
+        </div>
+        
+      </div><!-- end screens-container -->
+      
+      <!-- BOTTOM NAVIGATION -->
+      <nav id="bottom-nav" class="bottom-nav hidden">
+        <button class="bottom-nav-btn active" data-nav="home" onclick="App.navigate('home')">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          <span data-i18n="nav.home">Home</span>
+        </button>
+        <button class="bottom-nav-btn" data-nav="my-ticket" onclick="App.navigate('my-ticket')">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v2z"/></svg>
+          <span data-i18n="nav.myTicket">My Ticket</span>
+        </button>
+        <button class="bottom-nav-btn" data-nav="live-status" onclick="App.navigate('live-status')">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg>
+          <span data-i18n="nav.live">Live</span>
+        </button>
+        <button class="bottom-nav-btn" data-nav="help" onclick="App.navigate('help')">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+          <span data-i18n="nav.help">Help</span>
+        </button>
+      </nav>
+      
+      <!-- DEMO CONTROLS PANEL -->
+      <div id="demo-controls" class="demo-panel">
+        <div class="demo-panel-header" id="demo-panel-toggle">
+          <span>🎮 Demo Controls</span>
+          <span id="demo-toggle-icon">▲</span>
+        </div>
+        <div id="demo-panel-body">
+          <div class="demo-row">
+            <button class="demo-btn green" id="demo-start">▶ Start</button>
+            <button class="demo-btn yellow" id="demo-pause">⏸ Pause</button>
+            <button class="demo-btn red" id="demo-reset">↺ Reset</button>
+          </div>
+          <div class="demo-row">
+            <label class="demo-label">Speed:</label>
+            <select id="demo-speed" class="demo-select">
+              <option value="1">1×</option>
+              <option value="5" selected>5×</option>
+              <option value="10">10×</option>
+              <option value="30">30×</option>
+            </select>
+          </div>
+          <div class="demo-row">
+            <button class="demo-btn blue" id="demo-skip-boarding">→ Boarding</button>
+            <button class="demo-btn blue" id="demo-skip-travel">→ Travel</button>
+          </div>
+          <div class="demo-row">
+            <button class="demo-btn blue" id="demo-skip-destination">→ Destination</button>
+            <button class="demo-btn orange" id="demo-trigger-delay">⚠ Delay</button>
+          </div>
+          <div class="demo-time-display">
+            Sim time: <span id="demo-sim-time">--:--</span>
+          </div>
+        </div>
+      </div>
+      
+      <!-- CHAT ASSISTANT WIDGET -->
+      <div id="chat-widget" class="chat-widget hidden">
+        <div class="chat-header">
+          <span>🤖 <span data-i18n="chat.title">Ask MAHSR</span></span>
+          <button id="chat-close" class="chat-close">✕</button>
+        </div>
+        <div id="chat-messages" class="chat-messages">
+          <div class="chat-bubble bot" data-i18n="chat.greeting">Hi! I'm your MAHSR assistant. Ask me anything about your journey!</div>
+        </div>
+        <div class="chat-input-row">
+          <button id="chat-mic" class="chat-mic-btn" title="Voice input">🎤</button>
+          <input type="text" id="chat-input" class="chat-input" placeholder="Type a question...">
+          <button id="chat-send" class="chat-send-btn">➤</button>
+        </div>
+      </div>
+      <button id="chat-toggle" class="chat-fab">🤖</button>
+      
+    </div><!-- end phone-frame -->
+  </div><!-- end app-shell -->
+  
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/qrcodejs@1.0.0/qrcode.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/simulator.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,991 @@
+{
+  "BKC": {
+    "stationId": "BKC",
+    "stationName": "Mumbai BKC",
+    "steps": [
+      {
+        "stepId": 1,
+        "phase": "Entry",
+        "icon": "door",
+        "titleEn": "Enter Station",
+        "titleHi": "स्टेशन में प्रवेश करें",
+        "titleMr": "स्टेशनमध्ये प्रवेश करा",
+        "instructionEn": "Enter through the main gate on BKC Road. Show your e-ticket QR code at the entry scanner. Multiple entry gates available — Gate 1 (North) and Gate 2 (South).",
+        "instructionHi": "बीकेसी रोड पर मुख्य द्वार से प्रवेश करें। प्रवेश स्कैनर पर अपना ई-टिकट QR कोड दिखाएं। कई प्रवेश द्वार उपलब्ध हैं — गेट 1 (उत्तर) और गेट 2 (दक्षिण)।",
+        "instructionMr": "बीकेसी रोडवरील मुख्य दरवाजातून प्रवेश करा. प्रवेश स्कॅनरवर तुमचा ई-तिकीट QR कोड दाखवा. अनेक प्रवेश दरवाजे उपलब्ध आहेत — गेट 1 (उत्तर) आणि गेट 2 (दक्षिण).",
+        "walkTimeMinutes": 2,
+        "svgIcon": "entry"
+      },
+      {
+        "stepId": 2,
+        "phase": "Security",
+        "icon": "shield",
+        "titleEn": "Security Check",
+        "titleHi": "सुरक्षा जांच",
+        "titleMr": "सुरक्षा तपासणी",
+        "instructionEn": "Proceed to the security screening area. Place all bags on the X-ray belt. Walk through the full-body scanner. CISF personnel will assist if needed.",
+        "instructionHi": "सुरक्षा जांच क्षेत्र में जाएं। सभी बैग X-रे बेल्ट पर रखें। पूर्ण-शरीर स्कैनर से गुजरें। CISF कर्मचारी जरूरत पड़ने पर सहायता करेंगे।",
+        "instructionMr": "सुरक्षा तपासणी क्षेत्राकडे जा. सर्व बॅग X-रे बेल्टवर ठेवा. फुल-बॉडी स्कॅनरमधून जा. आवश्यक असल्यास CISF कर्मचारी मदत करतील.",
+        "walkTimeMinutes": 3,
+        "svgIcon": "security"
+      },
+      {
+        "stepId": 3,
+        "phase": "Concourse",
+        "icon": "building",
+        "titleEn": "Main Concourse",
+        "titleHi": "मुख्य कॉनकोर्स",
+        "titleMr": "मुख्य काँकोर्स",
+        "instructionEn": "Enter the main concourse. Check the digital departure board for your train number and platform. Food court, ATM, and waiting lounge are on this level.",
+        "instructionHi": "मुख्य कॉनकोर्स में प्रवेश करें। अपने ट्रेन नंबर और प्लेटफार्म के लिए डिजिटल प्रस्थान बोर्ड देखें। फूड कोर्ट, ATM, और प्रतीक्षा लाउंज इसी स्तर पर हैं।",
+        "instructionMr": "मुख्य काँकोर्समध्ये प्रवेश करा. तुमचा ट्रेन नंबर आणि प्लॅटफॉर्मसाठी डिजिटल निर्गमन बोर्ड पहा. फूड कोर्ट, ATM आणि प्रतीक्षा लाउंज या स्तरावर आहेत.",
+        "walkTimeMinutes": 2,
+        "svgIcon": "concourse"
+      },
+      {
+        "stepId": 4,
+        "phase": "Platform",
+        "icon": "train",
+        "titleEn": "Proceed to Platform",
+        "titleHi": "प्लेटफॉर्म की ओर बढ़ें",
+        "titleMr": "प्लॅटफॉर्मकडे जा",
+        "instructionEn": "Take the escalator or lift to your designated platform (1 or 2). Platform gates open 20 minutes before departure. Keep your ticket ready for platform gate scan.",
+        "instructionHi": "अपने निर्धारित प्लेटफार्म (1 या 2) तक एस्केलेटर या लिफ्ट से जाएं। प्लेटफार्म गेट प्रस्थान से 20 मिनट पहले खुलते हैं। प्लेटफार्म गेट स्कैन के लिए अपना टिकट तैयार रखें।",
+        "instructionMr": "तुमच्या नियुक्त प्लॅटफॉर्मवर (1 किंवा 2) एस्केलेटर किंवा लिफ्टने जा. प्लॅटफॉर्म गेट निर्गमनाच्या 20 मिनिटे आधी उघडतात. प्लॅटफॉर्म गेट स्कॅनसाठी तुमचे तिकीट तयार ठेवा.",
+        "walkTimeMinutes": 4,
+        "svgIcon": "platform"
+      },
+      {
+        "stepId": 5,
+        "phase": "Coach",
+        "icon": "coach",
+        "titleEn": "Find Your Coach",
+        "titleHi": "अपना कोच खोजें",
+        "titleMr": "तुमचा कोच शोधा",
+        "instructionEn": "Coach position indicators are displayed on platform screens and painted on the platform floor. Executive coaches (E1, E2) are at the front. Business coaches (B1–B8) follow behind.",
+        "instructionHi": "कोच स्थिति संकेतक प्लेटफार्म स्क्रीन पर और प्लेटफार्म फर्श पर चित्रित हैं। एक्जीक्यूटिव कोच (E1, E2) आगे हैं। बिजनेस कोच (B1–B8) पीछे हैं।",
+        "instructionMr": "कोच स्थिती निर्देशक प्लॅटफॉर्म स्क्रीनवर आणि प्लॅटफॉर्मच्या मजल्यावर रंगवलेले आहेत. एक्झिक्युटिव्ह कोच (E1, E2) समोर आहेत. बिझनेस कोच (B1–B8) मागे आहेत.",
+        "walkTimeMinutes": 2,
+        "svgIcon": "coach"
+      },
+      {
+        "stepId": 6,
+        "phase": "Seat",
+        "icon": "seat",
+        "titleEn": "Take Your Seat",
+        "titleHi": "अपनी सीट लें",
+        "titleMr": "तुमची जागा घ्या",
+        "instructionEn": "Board the train and locate your seat using the seat number on your ticket. Overhead luggage racks are available. Cabin crew will verify tickets after departure.",
+        "instructionHi": "ट्रेन में बोर्ड करें और अपने टिकट पर सीट नंबर का उपयोग करके अपनी सीट ढूंढें। ओवरहेड लगेज रैक उपलब्ध हैं। केबिन क्रू प्रस्थान के बाद टिकट सत्यापित करेगा।",
+        "instructionMr": "ट्रेनमध्ये चढा आणि तुमच्या तिकिटावरील सीट नंबर वापरून तुमची जागा शोधा. ओव्हरहेड लगेज रॅक उपलब्ध आहेत. केबिन क्रू निर्गमनानंतर तिकिटे तपासेल.",
+        "walkTimeMinutes": 1,
+        "svgIcon": "seat"
+      }
+    ],
+    "accessibilityServices": {
+      "wheelchairAvailable": true,
+      "helpDeskLocation": "Main Concourse, near Gate 1",
+      "dedicatedLift": true,
+      "brailleSignage": true
+    }
+  },
+  "TNE": {
+    "stationId": "TNE",
+    "stationName": "Thane",
+    "steps": [
+      {
+        "stepId": 1,
+        "phase": "Entry",
+        "icon": "door",
+        "titleEn": "Enter Station",
+        "titleHi": "स्टेशन में प्रवेश करें",
+        "titleMr": "स्टेशनमध्ये प्रवेश करा",
+        "instructionEn": "Enter through the main gate on Station Road. Scan your e-ticket QR code at the entry turnstile.",
+        "instructionHi": "स्टेशन रोड पर मुख्य द्वार से प्रवेश करें। प्रवेश टर्नस्टाइल पर अपना ई-टिकट QR कोड स्कैन करें।",
+        "instructionMr": "स्टेशन रोडवरील मुख्य दरवाजातून प्रवेश करा. प्रवेश टर्नस्टाइलवर तुमचा ई-तिकीट QR कोड स्कॅन करा.",
+        "walkTimeMinutes": 2,
+        "svgIcon": "entry"
+      },
+      {
+        "stepId": 2,
+        "phase": "Security",
+        "icon": "shield",
+        "titleEn": "Security Check",
+        "titleHi": "सुरक्षा जांच",
+        "titleMr": "सुरक्षा तपासणी",
+        "instructionEn": "Proceed to security screening. Place bags on X-ray belt and walk through the scanner.",
+        "instructionHi": "सुरक्षा जांच में जाएं। बैग को X-रे बेल्ट पर रखें और स्कैनर से गुजरें।",
+        "instructionMr": "सुरक्षा तपासणीकडे जा. बॅग X-रे बेल्टवर ठेवा आणि स्कॅनरमधून जा.",
+        "walkTimeMinutes": 3,
+        "svgIcon": "security"
+      },
+      {
+        "stepId": 3,
+        "phase": "Platform",
+        "icon": "train",
+        "titleEn": "Proceed to Platform",
+        "titleHi": "प्लेटफॉर्म की ओर बढ़ें",
+        "titleMr": "प्लॅटफॉर्मकडे जा",
+        "instructionEn": "Check the departure board and take the stairs or lift to your designated platform. Platform gates open 15 minutes before departure.",
+        "instructionHi": "प्रस्थान बोर्ड देखें और सीढ़ियों या लिफ्ट से अपने निर्धारित प्लेटफार्म तक जाएं। प्लेटफार्म गेट प्रस्थान से 15 मिनट पहले खुलते हैं।",
+        "instructionMr": "निर्गमन बोर्ड पहा आणि पायऱ्या किंवा लिफ्टने तुमच्या नियुक्त प्लॅटफॉर्मवर जा. प्लॅटफॉर्म गेट निर्गमनाच्या 15 मिनिटे आधी उघडतात.",
+        "walkTimeMinutes": 3,
+        "svgIcon": "platform"
+      },
+      {
+        "stepId": 4,
+        "phase": "Coach",
+        "icon": "coach",
+        "titleEn": "Find Your Coach",
+        "titleHi": "अपना कोच खोजें",
+        "titleMr": "तुमचा कोच शोधा",
+        "instructionEn": "Follow coach position markers on the platform floor to locate your coach (E1/E2 at front, B1–B8 behind).",
+        "instructionHi": "अपना कोच ढूंढने के लिए प्लेटफार्म के फर्श पर कोच स्थिति मार्करों का पालन करें (E1/E2 आगे, B1–B8 पीछे)।",
+        "instructionMr": "तुमचा कोच शोधण्यासाठी प्लॅटफॉर्मच्या मजल्यावरील कोच स्थिती चिन्हांचे अनुसरण करा (E1/E2 समोर, B1–B8 मागे).",
+        "walkTimeMinutes": 2,
+        "svgIcon": "coach"
+      },
+      {
+        "stepId": 5,
+        "phase": "Seat",
+        "icon": "seat",
+        "titleEn": "Take Your Seat",
+        "titleHi": "अपनी सीट लें",
+        "titleMr": "तुमची जागा घ्या",
+        "instructionEn": "Board the train and find your seat using the number on your ticket. Store luggage in overhead racks.",
+        "instructionHi": "ट्रेन में चढ़ें और अपने टिकट पर नंबर का उपयोग करके सीट ढूंढें। सामान ओवरहेड रैक में रखें।",
+        "instructionMr": "ट्रेनमध्ये चढा आणि तुमच्या तिकिटावरील नंबर वापरून जागा शोधा. सामान ओव्हरहेड रॅकमध्ये ठेवा.",
+        "walkTimeMinutes": 1,
+        "svgIcon": "seat"
+      }
+    ],
+    "accessibilityServices": {
+      "wheelchairAvailable": true,
+      "helpDeskLocation": "Ground Floor, near Entry Gate",
+      "dedicatedLift": true,
+      "brailleSignage": true
+    }
+  },
+  "VIR": {
+    "stationId": "VIR",
+    "stationName": "Virar",
+    "steps": [
+      {
+        "stepId": 1,
+        "phase": "Entry",
+        "icon": "door",
+        "titleEn": "Enter Station",
+        "titleHi": "स्टेशन में प्रवेश करें",
+        "titleMr": "स्टेशनमध्ये प्रवेश करा",
+        "instructionEn": "Enter from the MAHSR Virar station entrance on NH-48. Scan your QR ticket at the entry gate.",
+        "instructionHi": "NH-48 पर MAHSR विरार स्टेशन प्रवेश से अंदर जाएं। प्रवेश गेट पर अपना QR टिकट स्कैन करें।",
+        "instructionMr": "NH-48 वरील MAHSR विरार स्टेशन प्रवेशद्वारातून आत जा. प्रवेश गेटवर तुमचा QR तिकीट स्कॅन करा.",
+        "walkTimeMinutes": 2,
+        "svgIcon": "entry"
+      },
+      {
+        "stepId": 2,
+        "phase": "Security",
+        "icon": "shield",
+        "titleEn": "Security Check",
+        "titleHi": "सुरक्षा जांच",
+        "titleMr": "सुरक्षा तपासणी",
+        "instructionEn": "Complete security screening — place bags on the belt and pass through the body scanner.",
+        "instructionHi": "सुरक्षा जांच पूरी करें — बैग बेल्ट पर रखें और बॉडी स्कैनर से गुजरें।",
+        "instructionMr": "सुरक्षा तपासणी पूर्ण करा — बॅग बेल्टवर ठेवा आणि बॉडी स्कॅनरमधून जा.",
+        "walkTimeMinutes": 3,
+        "svgIcon": "security"
+      },
+      {
+        "stepId": 3,
+        "phase": "Platform",
+        "icon": "train",
+        "titleEn": "Go to Platform",
+        "titleHi": "प्लेटफॉर्म पर जाएं",
+        "titleMr": "प्लॅटफॉर्मवर जा",
+        "instructionEn": "Use stairs or lift to reach your platform. Check the digital board for platform number.",
+        "instructionHi": "अपने प्लेटफार्म तक पहुंचने के लिए सीढ़ियों या लिफ्ट का उपयोग करें। प्लेटफार्म नंबर के लिए डिजिटल बोर्ड देखें।",
+        "instructionMr": "तुमच्या प्लॅटफॉर्मपर्यंत पोहोचण्यासाठी पायऱ्या किंवा लिफ्ट वापरा. प्लॅटफॉर्म नंबरसाठी डिजिटल बोर्ड पहा.",
+        "walkTimeMinutes": 3,
+        "svgIcon": "platform"
+      },
+      {
+        "stepId": 4,
+        "phase": "Coach",
+        "icon": "coach",
+        "titleEn": "Find Your Coach",
+        "titleHi": "अपना कोच खोजें",
+        "titleMr": "तुमचा कोच शोधा",
+        "instructionEn": "Locate your coach using platform floor markings. Executive coaches at the front, Business at the rear.",
+        "instructionHi": "प्लेटफार्म फर्श चिह्नों का उपयोग करके अपना कोच ढूंढें। एक्जीक्यूटिव कोच आगे, बिजनेस पीछे।",
+        "instructionMr": "प्लॅटफॉर्मच्या मजल्यावरील चिन्हे वापरून तुमचा कोच शोधा. एक्झिक्युटिव्ह कोच समोर, बिझनेस मागे.",
+        "walkTimeMinutes": 2,
+        "svgIcon": "coach"
+      },
+      {
+        "stepId": 5,
+        "phase": "Seat",
+        "icon": "seat",
+        "titleEn": "Take Your Seat",
+        "titleHi": "अपनी सीट लें",
+        "titleMr": "तुमची जागा घ्या",
+        "instructionEn": "Board and find your assigned seat. Stow luggage overhead.",
+        "instructionHi": "बोर्ड करें और अपनी असाइन की गई सीट ढूंढें। सामान ऊपर रखें।",
+        "instructionMr": "चढा आणि तुमची नियुक्त जागा शोधा. सामान वरती ठेवा.",
+        "walkTimeMinutes": 1,
+        "svgIcon": "seat"
+      }
+    ],
+    "accessibilityServices": {
+      "wheelchairAvailable": true,
+      "helpDeskLocation": "Station Entrance, left of main gate",
+      "dedicatedLift": true,
+      "brailleSignage": false
+    }
+  },
+  "BSR": {
+    "stationId": "BSR",
+    "stationName": "Boisar",
+    "steps": [
+      {
+        "stepId": 1,
+        "phase": "Entry",
+        "icon": "door",
+        "titleEn": "Enter Station",
+        "titleHi": "स्टेशन में प्रवेश करें",
+        "titleMr": "स्टेशनमध्ये प्रवेश करा",
+        "instructionEn": "Enter MAHSR Boisar Station from the main approach road. Scan QR ticket at entry gate.",
+        "instructionHi": "मुख्य सड़क से MAHSR बोईसर स्टेशन में प्रवेश करें। प्रवेश गेट पर QR टिकट स्कैन करें।",
+        "instructionMr": "मुख्य रस्त्यावरून MAHSR बोईसर स्टेशनमध्ये प्रवेश करा. प्रवेश गेटवर QR तिकीट स्कॅन करा.",
+        "walkTimeMinutes": 2,
+        "svgIcon": "entry"
+      },
+      {
+        "stepId": 2,
+        "phase": "Security",
+        "icon": "shield",
+        "titleEn": "Security Check",
+        "titleHi": "सुरक्षा जांच",
+        "titleMr": "सुरक्षा तपासणी",
+        "instructionEn": "Pass through security screening with baggage X-ray and body scanner.",
+        "instructionHi": "सामान X-रे और बॉडी स्कैनर के साथ सुरक्षा जांच से गुजरें।",
+        "instructionMr": "बॅगेज X-रे आणि बॉडी स्कॅनरसह सुरक्षा तपासणीतून जा.",
+        "walkTimeMinutes": 3,
+        "svgIcon": "security"
+      },
+      {
+        "stepId": 3,
+        "phase": "Platform",
+        "icon": "train",
+        "titleEn": "Go to Platform",
+        "titleHi": "प्लेटफॉर्म पर जाएं",
+        "titleMr": "प्लॅटफॉर्मवर जा",
+        "instructionEn": "Walk to your designated platform. Check the board for platform assignment.",
+        "instructionHi": "अपने निर्धारित प्लेटफार्म पर चलें। प्लेटफार्म असाइनमेंट के लिए बोर्ड देखें।",
+        "instructionMr": "तुमच्या नियुक्त प्लॅटफॉर्मवर चाला. प्लॅटफॉर्म नियुक्तीसाठी बोर्ड पहा.",
+        "walkTimeMinutes": 3,
+        "svgIcon": "platform"
+      },
+      {
+        "stepId": 4,
+        "phase": "Coach",
+        "icon": "coach",
+        "titleEn": "Find Your Coach",
+        "titleHi": "अपना कोच खोजें",
+        "titleMr": "तुमचा कोच शोधा",
+        "instructionEn": "Use platform floor markings to find your coach position.",
+        "instructionHi": "अपने कोच की स्थिति खोजने के लिए प्लेटफार्म फर्श चिह्नों का उपयोग करें।",
+        "instructionMr": "तुमच्या कोचची स्थिती शोधण्यासाठी प्लॅटफॉर्मच्या मजल्यावरील चिन्हे वापरा.",
+        "walkTimeMinutes": 2,
+        "svgIcon": "coach"
+      },
+      {
+        "stepId": 5,
+        "phase": "Seat",
+        "icon": "seat",
+        "titleEn": "Take Your Seat",
+        "titleHi": "अपनी सीट लें",
+        "titleMr": "तुमची जागा घ्या",
+        "instructionEn": "Board and find your assigned seat using the ticket number.",
+        "instructionHi": "टिकट नंबर का उपयोग करके बोर्ड करें और अपनी असाइन की गई सीट ढूंढें।",
+        "instructionMr": "तिकीट नंबर वापरून चढा आणि तुमची नियुक्त जागा शोधा.",
+        "walkTimeMinutes": 1,
+        "svgIcon": "seat"
+      }
+    ],
+    "accessibilityServices": {
+      "wheelchairAvailable": true,
+      "helpDeskLocation": "Main Entrance, information counter",
+      "dedicatedLift": true,
+      "brailleSignage": false
+    }
+  },
+  "VPI": {
+    "stationId": "VPI",
+    "stationName": "Vapi",
+    "steps": [
+      {
+        "stepId": 1,
+        "phase": "Entry",
+        "icon": "door",
+        "titleEn": "Enter Station",
+        "titleHi": "स्टेशन में प्रवेश करें",
+        "titleMr": "स्टेशनमध्ये प्रवेश करा",
+        "instructionEn": "Enter MAHSR Vapi Station from the main road. Present QR ticket at the automated entry gate.",
+        "instructionHi": "मुख्य सड़क से MAHSR वापी स्टेशन में प्रवेश करें। स्वचालित प्रवेश गेट पर QR टिकट प्रस्तुत करें।",
+        "instructionMr": "मुख्य रस्त्यावरून MAHSR वापी स्टेशनमध्ये प्रवेश करा. स्वयंचलित प्रवेश गेटवर QR तिकीट सादर करा.",
+        "walkTimeMinutes": 2,
+        "svgIcon": "entry"
+      },
+      {
+        "stepId": 2,
+        "phase": "Security",
+        "icon": "shield",
+        "titleEn": "Security Check",
+        "titleHi": "सुरक्षा जांच",
+        "titleMr": "सुरक्षा तपासणी",
+        "instructionEn": "Complete security screening. All bags must go through X-ray. Walk through the body scanner.",
+        "instructionHi": "सुरक्षा जांच पूरी करें। सभी बैग X-रे से होने चाहिए। बॉडी स्कैनर से गुजरें।",
+        "instructionMr": "सुरक्षा तपासणी पूर्ण करा. सर्व बॅग X-रेमधून जाणे आवश्यक आहे. बॉडी स्कॅनरमधून जा.",
+        "walkTimeMinutes": 3,
+        "svgIcon": "security"
+      },
+      {
+        "stepId": 3,
+        "phase": "Platform",
+        "icon": "train",
+        "titleEn": "Go to Platform",
+        "titleHi": "प्लेटफॉर्म पर जाएं",
+        "titleMr": "प्लॅटफॉर्मवर जा",
+        "instructionEn": "Check the display board and walk or take lift to your platform.",
+        "instructionHi": "डिस्प्ले बोर्ड देखें और अपने प्लेटफार्म तक चलें या लिफ्ट लें।",
+        "instructionMr": "डिस्प्ले बोर्ड पहा आणि तुमच्या प्लॅटफॉर्मपर्यंत चाला किंवा लिफ्ट घ्या.",
+        "walkTimeMinutes": 3,
+        "svgIcon": "platform"
+      },
+      {
+        "stepId": 4,
+        "phase": "Coach",
+        "icon": "coach",
+        "titleEn": "Find Your Coach",
+        "titleHi": "अपना कोच खोजें",
+        "titleMr": "तुमचा कोच शोधा",
+        "instructionEn": "Follow floor markings to your coach. Executive (E1, E2) at front; Business (B1–B8) at rear.",
+        "instructionHi": "अपने कोच तक फर्श चिह्नों का पालन करें। एक्जीक्यूटिव (E1, E2) आगे; बिजनेस (B1–B8) पीछे।",
+        "instructionMr": "तुमच्या कोचपर्यंत मजल्यावरील चिन्हांचे अनुसरण करा. एक्झिक्युटिव्ह (E1, E2) समोर; बिझनेस (B1–B8) मागे.",
+        "walkTimeMinutes": 2,
+        "svgIcon": "coach"
+      },
+      {
+        "stepId": 5,
+        "phase": "Seat",
+        "icon": "seat",
+        "titleEn": "Take Your Seat",
+        "titleHi": "अपनी सीट लें",
+        "titleMr": "तुमची जागा घ्या",
+        "instructionEn": "Board and settle into your assigned seat. Store hand baggage overhead.",
+        "instructionHi": "बोर्ड करें और अपनी असाइन की गई सीट में बैठें। हैंड बैगेज ऊपर रखें।",
+        "instructionMr": "चढा आणि तुमच्या नियुक्त जागेवर बसा. हँड बॅगेज वरती ठेवा.",
+        "walkTimeMinutes": 1,
+        "svgIcon": "seat"
+      }
+    ],
+    "accessibilityServices": {
+      "wheelchairAvailable": true,
+      "helpDeskLocation": "Ground Floor, near main entrance",
+      "dedicatedLift": true,
+      "brailleSignage": false
+    }
+  },
+  "BLM": {
+    "stationId": "BLM",
+    "stationName": "Bilimora",
+    "steps": [
+      {
+        "stepId": 1,
+        "phase": "Entry",
+        "icon": "door",
+        "titleEn": "Enter Station",
+        "titleHi": "स्टेशन में प्रवेश करें",
+        "titleMr": "स्टेशनमध्ये प्रवेश करा",
+        "instructionEn": "Enter MAHSR Bilimora station. Scan your e-ticket at the entry gate.",
+        "instructionHi": "MAHSR बिलिमोरा स्टेशन में प्रवेश करें। प्रवेश गेट पर अपना ई-टिकट स्कैन करें।",
+        "instructionMr": "MAHSR बिलिमोरा स्टेशनमध्ये प्रवेश करा. प्रवेश गेटवर तुमचा ई-तिकीट स्कॅन करा.",
+        "walkTimeMinutes": 2,
+        "svgIcon": "entry"
+      },
+      {
+        "stepId": 2,
+        "phase": "Security",
+        "icon": "shield",
+        "titleEn": "Security Check",
+        "titleHi": "सुरक्षा जांच",
+        "titleMr": "सुरक्षा तपासणी",
+        "instructionEn": "Go through security screening with X-ray and body scanner.",
+        "instructionHi": "X-रे और बॉडी स्कैनर के साथ सुरक्षा जांच से गुजरें।",
+        "instructionMr": "X-रे आणि बॉडी स्कॅनरसह सुरक्षा तपासणीतून जा.",
+        "walkTimeMinutes": 3,
+        "svgIcon": "security"
+      },
+      {
+        "stepId": 3,
+        "phase": "Platform",
+        "icon": "train",
+        "titleEn": "Go to Platform",
+        "titleHi": "प्लेटफॉर्म पर जाएं",
+        "titleMr": "प्लॅटफॉर्मवर जा",
+        "instructionEn": "Walk to your designated platform. This is a smaller station — platform is a short walk from entry.",
+        "instructionHi": "अपने निर्धारित प्लेटफार्म पर चलें। यह एक छोटा स्टेशन है — प्रवेश से प्लेटफार्म थोड़ी दूर है।",
+        "instructionMr": "तुमच्या नियुक्त प्लॅटफॉर्मवर चाला. हे एक लहान स्टेशन आहे — प्रवेशापासून प्लॅटफॉर्म थोड्या अंतरावर आहे.",
+        "walkTimeMinutes": 2,
+        "svgIcon": "platform"
+      },
+      {
+        "stepId": 4,
+        "phase": "Coach",
+        "icon": "coach",
+        "titleEn": "Find Your Coach",
+        "titleHi": "अपना कोच खोजें",
+        "titleMr": "तुमचा कोच शोधा",
+        "instructionEn": "Use floor markings to find your coach. Train stops for 2 minutes — board promptly.",
+        "instructionHi": "अपना कोच ढूंढने के लिए फर्श चिह्नों का उपयोग करें। ट्रेन 2 मिनट रुकती है — तुरंत बोर्ड करें।",
+        "instructionMr": "तुमचा कोच शोधण्यासाठी मजल्यावरील चिन्हे वापरा. ट्रेन 2 मिनिटे थांबते — त्वरित चढा.",
+        "walkTimeMinutes": 2,
+        "svgIcon": "coach"
+      },
+      {
+        "stepId": 5,
+        "phase": "Seat",
+        "icon": "seat",
+        "titleEn": "Take Your Seat",
+        "titleHi": "अपनी सीट लें",
+        "titleMr": "तुमची जागा घ्या",
+        "instructionEn": "Board quickly and find your seat using the ticket number.",
+        "instructionHi": "जल्दी से बोर्ड करें और टिकट नंबर का उपयोग करके अपनी सीट ढूंढें।",
+        "instructionMr": "लवकर चढा आणि तिकीट नंबर वापरून तुमची जागा शोधा.",
+        "walkTimeMinutes": 1,
+        "svgIcon": "seat"
+      }
+    ],
+    "accessibilityServices": {
+      "wheelchairAvailable": true,
+      "helpDeskLocation": "Station Entrance",
+      "dedicatedLift": false,
+      "brailleSignage": false
+    }
+  },
+  "SRT": {
+    "stationId": "SRT",
+    "stationName": "Surat",
+    "steps": [
+      {
+        "stepId": 1,
+        "phase": "Entry",
+        "icon": "door",
+        "titleEn": "Enter Station",
+        "titleHi": "स्टेशन में प्रवेश करें",
+        "titleMr": "स्टेशनमध्ये प्रवेश करा",
+        "instructionEn": "Enter MAHSR Surat Station from the Sarthana approach. Two entry gates available — Gate A (North) and Gate B (East). Scan your QR e-ticket at the turnstile.",
+        "instructionHi": "सार्थाना से MAHSR सूरत स्टेशन में प्रवेश करें। दो प्रवेश द्वार उपलब्ध हैं — गेट A (उत्तर) और गेट B (पूर्व)। टर्नस्टाइल पर अपना QR ई-टिकट स्कैन करें।",
+        "instructionMr": "सार्थानाहून MAHSR सुरत स्टेशनमध्ये प्रवेश करा. दोन प्रवेश दरवाजे उपलब्ध आहेत — गेट A (उत्तर) आणि गेट B (पूर्व). टर्नस्टाइलवर तुमचा QR ई-तिकीट स्कॅन करा.",
+        "walkTimeMinutes": 2,
+        "svgIcon": "entry"
+      },
+      {
+        "stepId": 2,
+        "phase": "Security",
+        "icon": "shield",
+        "titleEn": "Security Check",
+        "titleHi": "सुरक्षा जांच",
+        "titleMr": "सुरक्षा तपासणी",
+        "instructionEn": "Proceed to security. Multiple lanes available to reduce wait time. Place all metal items in the tray before scanning.",
+        "instructionHi": "सुरक्षा में जाएं। प्रतीक्षा समय कम करने के लिए कई लेन उपलब्ध हैं। स्कैनिंग से पहले ट्रे में सभी धातु की वस्तुएं रखें।",
+        "instructionMr": "सुरक्षाकडे जा. प्रतीक्षा वेळ कमी करण्यासाठी अनेक लेन उपलब्ध आहेत. स्कॅनिंगपूर्वी ट्रेमध्ये सर्व धातूच्या वस्तू ठेवा.",
+        "walkTimeMinutes": 3,
+        "svgIcon": "security"
+      },
+      {
+        "stepId": 3,
+        "phase": "Concourse",
+        "icon": "building",
+        "titleEn": "Main Concourse",
+        "titleHi": "मुख्य कॉनकोर्स",
+        "titleMr": "मुख्य काँकोर्स",
+        "instructionEn": "Enter the main concourse. Food court on Level 1, waiting lounge on Level 2. Check digital departure boards for your train and platform.",
+        "instructionHi": "मुख्य कॉनकोर्स में प्रवेश करें। स्तर 1 पर फूड कोर्ट, स्तर 2 पर प्रतीक्षा लाउंज। अपनी ट्रेन और प्लेटफार्म के लिए डिजिटल प्रस्थान बोर्ड देखें।",
+        "instructionMr": "मुख्य काँकोर्समध्ये प्रवेश करा. लेव्हल 1 वर फूड कोर्ट, लेव्हल 2 वर प्रतीक्षा लाउंज. तुमची ट्रेन आणि प्लॅटफॉर्मसाठी डिजिटल निर्गमन बोर्ड पहा.",
+        "walkTimeMinutes": 2,
+        "svgIcon": "concourse"
+      },
+      {
+        "stepId": 4,
+        "phase": "Platform",
+        "icon": "train",
+        "titleEn": "Proceed to Platform",
+        "titleHi": "प्लेटफॉर्म की ओर बढ़ें",
+        "titleMr": "प्लॅटफॉर्मकडे जा",
+        "instructionEn": "Take escalator or lift to your platform. Scan your ticket again at the platform gate. Gates open 20 minutes before departure.",
+        "instructionHi": "अपने प्लेटफार्म के लिए एस्केलेटर या लिफ्ट लें। प्लेटफार्म गेट पर फिर से टिकट स्कैन करें। गेट प्रस्थान से 20 मिनट पहले खुलते हैं।",
+        "instructionMr": "तुमच्या प्लॅटफॉर्मसाठी एस्केलेटर किंवा लिफ्ट घ्या. प्लॅटफॉर्म गेटवर पुन्हा तिकीट स्कॅन करा. गेट निर्गमनाच्या 20 मिनिटे आधी उघडतात.",
+        "walkTimeMinutes": 4,
+        "svgIcon": "platform"
+      },
+      {
+        "stepId": 5,
+        "phase": "Coach",
+        "icon": "coach",
+        "titleEn": "Find Your Coach",
+        "titleHi": "अपना कोच खोजें",
+        "titleMr": "तुमचा कोच शोधा",
+        "instructionEn": "Platform screens and floor markings indicate coach positions. Executive coaches E1 & E2 are at the front of the train.",
+        "instructionHi": "प्लेटफार्म स्क्रीन और फर्श चिह्न कोच स्थितियों को दर्शाते हैं। एक्जीक्यूटिव कोच E1 और E2 ट्रेन के आगे हैं।",
+        "instructionMr": "प्लॅटफॉर्म स्क्रीन आणि मजल्यावरील चिन्हे कोच स्थिती दर्शवतात. एक्झिक्युटिव्ह कोच E1 आणि E2 ट्रेनच्या समोर आहेत.",
+        "walkTimeMinutes": 2,
+        "svgIcon": "coach"
+      },
+      {
+        "stepId": 6,
+        "phase": "Seat",
+        "icon": "seat",
+        "titleEn": "Take Your Seat",
+        "titleHi": "अपनी सीट लें",
+        "titleMr": "तुमची जागा घ्या",
+        "instructionEn": "Board and find your seat. Cabin crew available to assist. Luggage storage in overhead bins.",
+        "instructionHi": "बोर्ड करें और अपनी सीट ढूंढें। केबिन क्रू सहायता के लिए उपलब्ध है। ओवरहेड बिन में सामान भंडारण।",
+        "instructionMr": "चढा आणि तुमची जागा शोधा. केबिन क्रू मदतीसाठी उपलब्ध आहे. ओव्हरहेड बिनमध्ये सामान साठवण.",
+        "walkTimeMinutes": 1,
+        "svgIcon": "seat"
+      }
+    ],
+    "accessibilityServices": {
+      "wheelchairAvailable": true,
+      "helpDeskLocation": "Main Concourse Level 1, near Gate A",
+      "dedicatedLift": true,
+      "brailleSignage": true
+    }
+  },
+  "BHR": {
+    "stationId": "BHR",
+    "stationName": "Bharuch",
+    "steps": [
+      {
+        "stepId": 1,
+        "phase": "Entry",
+        "icon": "door",
+        "titleEn": "Enter Station",
+        "titleHi": "स्टेशन में प्रवेश करें",
+        "titleMr": "स्टेशनमध्ये प्रवेश करा",
+        "instructionEn": "Enter MAHSR Bharuch Station from the main gate. Scan your QR ticket at entry.",
+        "instructionHi": "मुख्य द्वार से MAHSR भरूच स्टेशन में प्रवेश करें। प्रवेश पर अपना QR टिकट स्कैन करें।",
+        "instructionMr": "मुख्य दरवाजातून MAHSR भरूच स्टेशनमध्ये प्रवेश करा. प्रवेशावर तुमचा QR तिकीट स्कॅन करा.",
+        "walkTimeMinutes": 2,
+        "svgIcon": "entry"
+      },
+      {
+        "stepId": 2,
+        "phase": "Security",
+        "icon": "shield",
+        "titleEn": "Security Check",
+        "titleHi": "सुरक्षा जांच",
+        "titleMr": "सुरक्षा तपासणी",
+        "instructionEn": "Complete baggage and body security screening.",
+        "instructionHi": "सामान और बॉडी सुरक्षा जांच पूरी करें।",
+        "instructionMr": "बॅगेज आणि बॉडी सुरक्षा तपासणी पूर्ण करा.",
+        "walkTimeMinutes": 3,
+        "svgIcon": "security"
+      },
+      {
+        "stepId": 3,
+        "phase": "Platform",
+        "icon": "train",
+        "titleEn": "Go to Platform",
+        "titleHi": "प्लेटफॉर्म पर जाएं",
+        "titleMr": "प्लॅटफॉर्मवर जा",
+        "instructionEn": "Walk to your designated platform. Short halt — be on the platform well before the train arrives.",
+        "instructionHi": "अपने निर्धारित प्लेटफार्म पर चलें। ट्रेन आने से पहले प्लेटफार्म पर रहें।",
+        "instructionMr": "तुमच्या नियुक्त प्लॅटफॉर्मवर चाला. ट्रेन येण्याआधी प्लॅटफॉर्मवर असा.",
+        "walkTimeMinutes": 3,
+        "svgIcon": "platform"
+      },
+      {
+        "stepId": 4,
+        "phase": "Coach",
+        "icon": "coach",
+        "titleEn": "Find Your Coach",
+        "titleHi": "अपना कोच खोजें",
+        "titleMr": "तुमचा कोच शोधा",
+        "instructionEn": "Follow platform markings to your coach number.",
+        "instructionHi": "अपने कोच नंबर तक प्लेटफार्म चिह्नों का पालन करें।",
+        "instructionMr": "तुमच्या कोच नंबरपर्यंत प्लॅटफॉर्म चिन्हांचे अनुसरण करा.",
+        "walkTimeMinutes": 2,
+        "svgIcon": "coach"
+      },
+      {
+        "stepId": 5,
+        "phase": "Seat",
+        "icon": "seat",
+        "titleEn": "Take Your Seat",
+        "titleHi": "अपनी सीट लें",
+        "titleMr": "तुमची जागा घ्या",
+        "instructionEn": "Board promptly and find your assigned seat.",
+        "instructionHi": "तुरंत बोर्ड करें और अपनी असाइन की गई सीट ढूंढें।",
+        "instructionMr": "त्वरित चढा आणि तुमची नियुक्त जागा शोधा.",
+        "walkTimeMinutes": 1,
+        "svgIcon": "seat"
+      }
+    ],
+    "accessibilityServices": {
+      "wheelchairAvailable": true,
+      "helpDeskLocation": "Station Entrance, right of main gate",
+      "dedicatedLift": false,
+      "brailleSignage": false
+    }
+  },
+  "VDA": {
+    "stationId": "VDA",
+    "stationName": "Vadodara",
+    "steps": [
+      {
+        "stepId": 1,
+        "phase": "Entry",
+        "icon": "door",
+        "titleEn": "Enter Station",
+        "titleHi": "स्टेशन में प्रवेश करें",
+        "titleMr": "स्टेशनमध्ये प्रवेश करा",
+        "instructionEn": "Enter MAHSR Vadodara Station from the main approach. Gate 1 (West) is closest to parking. Gate 2 (East) is on the city side. Scan QR e-ticket at turnstile.",
+        "instructionHi": "मुख्य रास्ते से MAHSR वडोदरा स्टेशन में प्रवेश करें। गेट 1 (पश्चिम) पार्किंग के सबसे करीब है। गेट 2 (पूर्व) शहर की तरफ है। टर्नस्टाइल पर QR ई-टिकट स्कैन करें।",
+        "instructionMr": "मुख्य मार्गाने MAHSR वडोदरा स्टेशनमध्ये प्रवेश करा. गेट 1 (पश्चिम) पार्किंगजवळ आहे. गेट 2 (पूर्व) शहराच्या बाजूला आहे. टर्नस्टाइलवर QR ई-तिकीट स्कॅन करा.",
+        "walkTimeMinutes": 2,
+        "svgIcon": "entry"
+      },
+      {
+        "stepId": 2,
+        "phase": "Security",
+        "icon": "shield",
+        "titleEn": "Security Check",
+        "titleHi": "सुरक्षा जांच",
+        "titleMr": "सुरक्षा तपासणी",
+        "instructionEn": "Complete security screening. Multiple lanes available. Dedicated lane for passengers with accessibility needs.",
+        "instructionHi": "सुरक्षा जांच पूरी करें। कई लेन उपलब्ध हैं। विकलांग यात्रियों के लिए समर्पित लेन।",
+        "instructionMr": "सुरक्षा तपासणी पूर्ण करा. अनेक लेन उपलब्ध आहेत. अपंग प्रवाशांसाठी समर्पित लेन.",
+        "walkTimeMinutes": 3,
+        "svgIcon": "security"
+      },
+      {
+        "stepId": 3,
+        "phase": "Concourse",
+        "icon": "building",
+        "titleEn": "Main Concourse",
+        "titleHi": "मुख्य कॉनकोर्स",
+        "titleMr": "मुख्य काँकोर्स",
+        "instructionEn": "Walk to the main concourse. Food options and waiting lounge available. Check digital display for train platform.",
+        "instructionHi": "मुख्य कॉनकोर्स तक चलें। खाने के विकल्प और प्रतीक्षा लाउंज उपलब्ध हैं। ट्रेन प्लेटफार्म के लिए डिजिटल डिस्प्ले देखें।",
+        "instructionMr": "मुख्य काँकोर्सकडे चाला. खाण्याचे पर्याय आणि प्रतीक्षा लाउंज उपलब्ध आहे. ट्रेन प्लॅटफॉर्मसाठी डिजिटल डिस्प्ले पहा.",
+        "walkTimeMinutes": 2,
+        "svgIcon": "concourse"
+      },
+      {
+        "stepId": 4,
+        "phase": "Platform",
+        "icon": "train",
+        "titleEn": "Proceed to Platform",
+        "titleHi": "प्लेटफॉर्म की ओर बढ़ें",
+        "titleMr": "प्लॅटफॉर्मकडे जा",
+        "instructionEn": "Use escalator or lift to reach your platform. Platform gates open 20 minutes before departure. Scan ticket at platform gate.",
+        "instructionHi": "अपने प्लेटफार्म तक पहुंचने के लिए एस्केलेटर या लिफ्ट का उपयोग करें। प्लेटफार्म गेट प्रस्थान से 20 मिनट पहले खुलते हैं। प्लेटफार्म गेट पर टिकट स्कैन करें।",
+        "instructionMr": "तुमच्या प्लॅटफॉर्मपर्यंत पोहोचण्यासाठी एस्केलेटर किंवा लिफ्ट वापरा. प्लॅटफॉर्म गेट निर्गमनाच्या 20 मिनिटे आधी उघडतात. प्लॅटफॉर्म गेटवर तिकीट स्कॅन करा.",
+        "walkTimeMinutes": 4,
+        "svgIcon": "platform"
+      },
+      {
+        "stepId": 5,
+        "phase": "Coach",
+        "icon": "coach",
+        "titleEn": "Find Your Coach",
+        "titleHi": "अपना कोच खोजें",
+        "titleMr": "तुमचा कोच शोधा",
+        "instructionEn": "Platform screens and floor markings show coach positions. Executive (E1, E2) at front, Business (B1–B8) behind.",
+        "instructionHi": "प्लेटफार्म स्क्रीन और फर्श चिह्न कोच स्थितियों को दर्शाते हैं। एक्जीक्यूटिव (E1, E2) आगे, बिजनेस (B1–B8) पीछे।",
+        "instructionMr": "प्लॅटफॉर्म स्क्रीन आणि मजल्यावरील चिन्हे कोच स्थिती दर्शवतात. एक्झिक्युटिव्ह (E1, E2) समोर, बिझनेस (B1–B8) मागे.",
+        "walkTimeMinutes": 2,
+        "svgIcon": "coach"
+      },
+      {
+        "stepId": 6,
+        "phase": "Seat",
+        "icon": "seat",
+        "titleEn": "Take Your Seat",
+        "titleHi": "अपनी सीट लें",
+        "titleMr": "तुमची जागा घ्या",
+        "instructionEn": "Board and find your assigned seat. Stow luggage in overhead bins. Cabin crew will assist.",
+        "instructionHi": "बोर्ड करें और अपनी असाइन की गई सीट ढूंढें। ओवरहेड बिन में सामान रखें। केबिन क्रू सहायता करेगा।",
+        "instructionMr": "चढा आणि तुमची नियुक्त जागा शोधा. ओव्हरहेड बिनमध्ये सामान ठेवा. केबिन क्रू मदत करेल.",
+        "walkTimeMinutes": 1,
+        "svgIcon": "seat"
+      }
+    ],
+    "accessibilityServices": {
+      "wheelchairAvailable": true,
+      "helpDeskLocation": "Main Concourse, near Gate 1",
+      "dedicatedLift": true,
+      "brailleSignage": true
+    }
+  },
+  "AND": {
+    "stationId": "AND",
+    "stationName": "Anand",
+    "steps": [
+      {
+        "stepId": 1,
+        "phase": "Entry",
+        "icon": "door",
+        "titleEn": "Enter Station",
+        "titleHi": "स्टेशन में प्रवेश करें",
+        "titleMr": "स्टेशनमध्ये प्रवेश करा",
+        "instructionEn": "Enter MAHSR Anand Station from the main gate. Scan your e-ticket QR code at the entry.",
+        "instructionHi": "मुख्य द्वार से MAHSR आनंद स्टेशन में प्रवेश करें। प्रवेश पर अपना ई-टिकट QR कोड स्कैन करें।",
+        "instructionMr": "मुख्य दरवाजातून MAHSR आनंद स्टेशनमध्ये प्रवेश करा. प्रवेशावर तुमचा ई-तिकीट QR कोड स्कॅन करा.",
+        "walkTimeMinutes": 2,
+        "svgIcon": "entry"
+      },
+      {
+        "stepId": 2,
+        "phase": "Security",
+        "icon": "shield",
+        "titleEn": "Security Check",
+        "titleHi": "सुरक्षा जांच",
+        "titleMr": "सुरक्षा तपासणी",
+        "instructionEn": "Pass through X-ray and body scanner security screening.",
+        "instructionHi": "X-रे और बॉडी स्कैनर सुरक्षा जांच से गुजरें।",
+        "instructionMr": "X-रे आणि बॉडी स्कॅनर सुरक्षा तपासणीतून जा.",
+        "walkTimeMinutes": 3,
+        "svgIcon": "security"
+      },
+      {
+        "stepId": 3,
+        "phase": "Platform",
+        "icon": "train",
+        "titleEn": "Go to Platform",
+        "titleHi": "प्लेटफॉर्म पर जाएं",
+        "titleMr": "प्लॅटफॉर्मवर जा",
+        "instructionEn": "Walk to your platform. This is a smaller station with quick access to platforms.",
+        "instructionHi": "अपने प्लेटफार्म तक चलें। यह एक छोटा स्टेशन है जहाँ प्लेटफार्म तक जल्दी पहुंचा जा सकता है।",
+        "instructionMr": "तुमच्या प्लॅटफॉर्मवर चाला. हे एक लहान स्टेशन आहे ज्यात प्लॅटफॉर्मपर्यंत जलद प्रवेश आहे.",
+        "walkTimeMinutes": 2,
+        "svgIcon": "platform"
+      },
+      {
+        "stepId": 4,
+        "phase": "Coach",
+        "icon": "coach",
+        "titleEn": "Find Your Coach",
+        "titleHi": "अपना कोच खोजें",
+        "titleMr": "तुमचा कोच शोधा",
+        "instructionEn": "Follow floor markings to your coach. Train halts for 2 minutes — board quickly.",
+        "instructionHi": "अपने कोच तक फर्श चिह्नों का पालन करें। ट्रेन 2 मिनट रुकती है — जल्दी बोर्ड करें।",
+        "instructionMr": "तुमच्या कोचपर्यंत मजल्यावरील चिन्हांचे अनुसरण करा. ट्रेन 2 मिनिटे थांबते — लवकर चढा.",
+        "walkTimeMinutes": 2,
+        "svgIcon": "coach"
+      },
+      {
+        "stepId": 5,
+        "phase": "Seat",
+        "icon": "seat",
+        "titleEn": "Take Your Seat",
+        "titleHi": "अपनी सीट लें",
+        "titleMr": "तुमची जागा घ्या",
+        "instructionEn": "Board and find your assigned seat using your ticket.",
+        "instructionHi": "बोर्ड करें और अपने टिकट का उपयोग करके अपनी असाइन की गई सीट ढूंढें।",
+        "instructionMr": "चढा आणि तुमचे तिकीट वापरून तुमची नियुक्त जागा शोधा.",
+        "walkTimeMinutes": 1,
+        "svgIcon": "seat"
+      }
+    ],
+    "accessibilityServices": {
+      "wheelchairAvailable": true,
+      "helpDeskLocation": "Station Entrance, near information counter",
+      "dedicatedLift": false,
+      "brailleSignage": false
+    }
+  },
+  "AMD": {
+    "stationId": "AMD",
+    "stationName": "Ahmedabad",
+    "steps": [
+      {
+        "stepId": 1,
+        "phase": "Entry",
+        "icon": "door",
+        "titleEn": "Enter Station",
+        "titleHi": "स्टेशन में प्रवेश करें",
+        "titleMr": "स्टेशनमध्ये प्रवेश करा",
+        "instructionEn": "Enter MAHSR Ahmedabad Station from the Sabarmati Road approach. Three entry gates: Gate 1 (South), Gate 2 (West), Gate 3 (North). Scan QR e-ticket at any gate turnstile.",
+        "instructionHi": "साबरमती रोड से MAHSR अहमदाबाद स्टेशन में प्रवेश करें। तीन प्रवेश द्वार: गेट 1 (दक्षिण), गेट 2 (पश्चिम), गेट 3 (उत्तर)। किसी भी गेट टर्नस्टाइल पर QR ई-टिकट स्कैन करें।",
+        "instructionMr": "साबरमती रोडवरून MAHSR अहमदाबाद स्टेशनमध्ये प्रवेश करा. तीन प्रवेश दरवाजे: गेट 1 (दक्षिण), गेट 2 (पश्चिम), गेट 3 (उत्तर). कोणत्याही गेट टर्नस्टाइलवर QR ई-तिकीट स्कॅन करा.",
+        "walkTimeMinutes": 2,
+        "svgIcon": "entry"
+      },
+      {
+        "stepId": 2,
+        "phase": "Security",
+        "icon": "shield",
+        "titleEn": "Security Check",
+        "titleHi": "सुरक्षा जांच",
+        "titleMr": "सुरक्षा तपासणी",
+        "instructionEn": "Proceed to security. Multiple fast-lane and standard lanes available. Dedicated accessible lane for passengers with special needs.",
+        "instructionHi": "सुरक्षा में जाएं। कई फास्ट-लेन और मानक लेन उपलब्ध हैं। विशेष जरूरतों वाले यात्रियों के लिए समर्पित सुलभ लेन।",
+        "instructionMr": "सुरक्षाकडे जा. अनेक फास्ट-लेन आणि मानक लेन उपलब्ध आहेत. विशेष गरजा असलेल्या प्रवाशांसाठी समर्पित प्रवेशयोग्य लेन.",
+        "walkTimeMinutes": 3,
+        "svgIcon": "security"
+      },
+      {
+        "stepId": 3,
+        "phase": "Concourse",
+        "icon": "building",
+        "titleEn": "Main Concourse",
+        "titleHi": "मुख्य कॉनकोर्स",
+        "titleMr": "मुख्य काँकोर्स",
+        "instructionEn": "Main concourse on Level 1. Food court, ATM, pharmacy, tourist info, and large waiting lounge all available. Check the departure boards for your train platform.",
+        "instructionHi": "स्तर 1 पर मुख्य कॉनकोर्स। फूड कोर्ट, ATM, फार्मेसी, पर्यटक जानकारी, और बड़ा प्रतीक्षा लाउंज उपलब्ध हैं। अपने ट्रेन प्लेटफार्म के लिए प्रस्थान बोर्ड देखें।",
+        "instructionMr": "लेव्हल 1 वर मुख्य काँकोर्स. फूड कोर्ट, ATM, फार्मसी, पर्यटन माहिती आणि मोठा प्रतीक्षा लाउंज उपलब्ध. तुमच्या ट्रेन प्लॅटफॉर्मसाठी निर्गमन बोर्ड पहा.",
+        "walkTimeMinutes": 3,
+        "svgIcon": "concourse"
+      },
+      {
+        "stepId": 4,
+        "phase": "Platform",
+        "icon": "train",
+        "titleEn": "Proceed to Platform",
+        "titleHi": "प्लेटफॉर्म की ओर बढ़ें",
+        "titleMr": "प्लॅटफॉर्मकडे जा",
+        "instructionEn": "Take the escalator or dedicated lift to your platform (1 or 2). Platform gates open 20 minutes before departure. Final ticket scan required at platform gate.",
+        "instructionHi": "अपने प्लेटफार्म (1 या 2) तक एस्केलेटर या समर्पित लिफ्ट लें। प्लेटफार्म गेट प्रस्थान से 20 मिनट पहले खुलते हैं। प्लेटफार्म गेट पर अंतिम टिकट स्कैन आवश्यक है।",
+        "instructionMr": "तुमच्या प्लॅटफॉर्मवर (1 किंवा 2) एस्केलेटर किंवा समर्पित लिफ्ट घ्या. प्लॅटफॉर्म गेट निर्गमनाच्या 20 मिनिटे आधी उघडतात. प्लॅटफॉर्म गेटवर अंतिम तिकीट स्कॅन आवश्यक आहे.",
+        "walkTimeMinutes": 4,
+        "svgIcon": "platform"
+      },
+      {
+        "stepId": 5,
+        "phase": "Coach",
+        "icon": "coach",
+        "titleEn": "Find Your Coach",
+        "titleHi": "अपना कोच खोजें",
+        "titleMr": "तुमचा कोच शोधा",
+        "instructionEn": "Platform overhead displays and floor markings show coach stop positions. Executive coaches E1 & E2 are at the train front.",
+        "instructionHi": "प्लेटफार्म ओवरहेड डिस्प्ले और फर्श चिह्न कोच स्टॉप पोजिशन दिखाते हैं। एक्जीक्यूटिव कोच E1 और E2 ट्रेन के आगे हैं।",
+        "instructionMr": "प्लॅटफॉर्म ओव्हरहेड डिस्प्ले आणि मजल्यावरील चिन्हे कोच स्टॉप पोझिशन दाखवतात. एक्झिक्युटिव्ह कोच E1 आणि E2 ट्रेनच्या समोर आहेत.",
+        "walkTimeMinutes": 2,
+        "svgIcon": "coach"
+      },
+      {
+        "stepId": 6,
+        "phase": "Seat",
+        "icon": "seat",
+        "titleEn": "Take Your Seat",
+        "titleHi": "अपनी सीट लें",
+        "titleMr": "तुमची जागा घ्या",
+        "instructionEn": "Board the train and find your seat. Cabin crew will greet and assist you. Luggage in overhead bins.",
+        "instructionHi": "ट्रेन में बोर्ड करें और अपनी सीट ढूंढें। केबिन क्रू आपका स्वागत करेगा और सहायता करेगा। ओवरहेड बिन में सामान।",
+        "instructionMr": "ट्रेनमध्ये चढा आणि तुमची जागा शोधा. केबिन क्रू तुमचे स्वागत करेल आणि मदत करेल. ओव्हरहेड बिनमध्ये सामान.",
+        "walkTimeMinutes": 1,
+        "svgIcon": "seat"
+      }
+    ],
+    "accessibilityServices": {
+      "wheelchairAvailable": true,
+      "helpDeskLocation": "Main Concourse Level 1, near Gate 1 and Gate 3",
+      "dedicatedLift": true,
+      "brailleSignage": true
+    }
+  },
+  "SBT": {
+    "stationId": "SBT",
+    "stationName": "Sabarmati",
+    "steps": [
+      {
+        "stepId": 1,
+        "phase": "Entry",
+        "icon": "door",
+        "titleEn": "Enter Station",
+        "titleHi": "स्टेशन में प्रवेश करें",
+        "titleMr": "स्टेशनमध्ये प्रवेश करा",
+        "instructionEn": "Enter MAHSR Sabarmati Depot Station — the northern terminus. Main gate is on Ashram Road. Gate 1 (Depot Side) and Gate 2 (City Side). Scan QR e-ticket at the turnstile.",
+        "instructionHi": "MAHSR साबरमती डिपो स्टेशन में प्रवेश करें — उत्तरी टर्मिनस। मुख्य द्वार आश्रम रोड पर है। गेट 1 (डिपो साइड) और गेट 2 (सिटी साइड)। टर्नस्टाइल पर QR ई-टिकट स्कैन करें।",
+        "instructionMr": "MAHSR साबरमती डेपो स्टेशनमध्ये प्रवेश करा — उत्तर टर्मिनस. मुख्य दरवाजा आश्रम रोडवर आहे. गेट 1 (डेपो साइड) आणि गेट 2 (सिटी साइड). टर्नस्टाइलवर QR ई-तिकीट स्कॅन करा.",
+        "walkTimeMinutes": 2,
+        "svgIcon": "entry"
+      },
+      {
+        "stepId": 2,
+        "phase": "Security",
+        "icon": "shield",
+        "titleEn": "Security Check",
+        "titleHi": "सुरक्षा जांच",
+        "titleMr": "सुरक्षा तपासणी",
+        "instructionEn": "Full security screening — X-ray for baggage, full-body scanner for passengers. CISF personnel on duty. Dedicated accessible lane available.",
+        "instructionHi": "पूर्ण सुरक्षा जांच — सामान के लिए X-रे, यात्रियों के लिए फुल-बॉडी स्कैनर। CISF कर्मी ड्यूटी पर। समर्पित सुलभ लेन उपलब्ध।",
+        "instructionMr": "पूर्ण सुरक्षा तपासणी — बॅगेजसाठी X-रे, प्रवाशांसाठी फुल-बॉडी स्कॅनर. CISF कर्मचारी ड्युटीवर. समर्पित प्रवेशयोग्य लेन उपलब्ध.",
+        "walkTimeMinutes": 3,
+        "svgIcon": "security"
+      },
+      {
+        "stepId": 3,
+        "phase": "Concourse",
+        "icon": "building",
+        "titleEn": "Main Concourse",
+        "titleHi": "मुख्य कॉनकोर्स",
+        "titleMr": "मुख्य काँकोर्स",
+        "instructionEn": "Large concourse with food court, waiting lounge, ATM, cloakroom, and tourist information. Check digital departure displays for your platform assignment.",
+        "instructionHi": "फूड कोर्ट, प्रतीक्षा लाउंज, ATM, क्लोकरूम, और पर्यटक जानकारी के साथ बड़ा कॉनकोर्स। अपने प्लेटफार्म असाइनमेंट के लिए डिजिटल प्रस्थान डिस्प्ले देखें।",
+        "instructionMr": "फूड कोर्ट, प्रतीक्षा लाउंज, ATM, क्लोकरूम आणि पर्यटन माहितीसह मोठा काँकोर्स. तुमच्या प्लॅटफॉर्म नियुक्तीसाठी डिजिटल निर्गमन डिस्प्ले पहा.",
+        "walkTimeMinutes": 3,
+        "svgIcon": "concourse"
+      },
+      {
+        "stepId": 4,
+        "phase": "Platform",
+        "icon": "train",
+        "titleEn": "Proceed to Platform",
+        "titleHi": "प्लेटफॉर्म की ओर बढ़ें",
+        "titleMr": "प्लॅटफॉर्मकडे जा",
+        "instructionEn": "Take escalator or lift to your platform. As the terminus station, trains are ready on the platform 30 minutes before departure. Gates open 25 minutes before departure.",
+        "instructionHi": "अपने प्लेटफार्म तक एस्केलेटर या लिफ्ट से जाएं। टर्मिनस स्टेशन के रूप में, ट्रेनें प्रस्थान से 30 मिनट पहले प्लेटफार्म पर तैयार होती हैं। गेट प्रस्थान से 25 मिनट पहले खुलते हैं।",
+        "instructionMr": "तुमच्या प्लॅटफॉर्मवर एस्केलेटर किंवा लिफ्टने जा. टर्मिनस स्टेशन म्हणून, ट्रेन निर्गमनाच्या 30 मिनिटे आधी प्लॅटफॉर्मवर तयार असतात. गेट निर्गमनाच्या 25 मिनिटे आधी उघडतात.",
+        "walkTimeMinutes": 4,
+        "svgIcon": "platform"
+      },
+      {
+        "stepId": 5,
+        "phase": "Coach",
+        "icon": "coach",
+        "titleEn": "Find Your Coach",
+        "titleHi": "अपना कोच खोजें",
+        "titleMr": "तुमचा कोच शोधा",
+        "instructionEn": "Platform signs, overhead displays, and floor markings all show coach positions. As a terminus, you have ample time to find your coach. Executive coaches at the front.",
+        "instructionHi": "प्लेटफार्म संकेत, ओवरहेड डिस्प्ले, और फर्श चिह्न सभी कोच स्थितियां दिखाते हैं। टर्मिनस के रूप में, आपके पास अपना कोच ढूंढने के लिए पर्याप्त समय है। एक्जीक्यूटिव कोच आगे हैं।",
+        "instructionMr": "प्लॅटफॉर्म चिन्हे, ओव्हरहेड डिस्प्ले आणि मजल्यावरील चिन्हे सर्व कोच स्थिती दाखवतात. टर्मिनस म्हणून, तुमचा कोच शोधण्यासाठी तुमच्याकडे भरपूर वेळ आहे. एक्झिक्युटिव्ह कोच समोर.",
+        "walkTimeMinutes": 2,
+        "svgIcon": "coach"
+      },
+      {
+        "stepId": 6,
+        "phase": "Seat",
+        "icon": "seat",
+        "titleEn": "Take Your Seat",
+        "titleHi": "अपनी सीट लें",
+        "titleMr": "तुमची जागा घ्या",
+        "instructionEn": "Board at leisure and settle into your assigned seat. Cabin crew will welcome you on board and assist with seating and luggage storage.",
+        "instructionHi": "आराम से बोर्ड करें और अपनी असाइन की गई सीट में बैठें। केबिन क्रू बोर्ड पर आपका स्वागत करेगा और सीटिंग और सामान भंडारण में सहायता करेगा।",
+        "instructionMr": "निवांतपणे चढा आणि तुमच्या नियुक्त जागेवर स्थिरावा. केबिन क्रू बोर्डवर तुमचे स्वागत करेल आणि बसण्यास व सामान साठवण्यास मदत करेल.",
+        "walkTimeMinutes": 1,
+        "svgIcon": "seat"
+      }
+    ],
+    "accessibilityServices": {
+      "wheelchairAvailable": true,
+      "helpDeskLocation": "Main Concourse, near Gate 1 and Gate 2",
+      "dedicatedLift": true,
+      "brailleSignage": true
+    }
+  }
+}
