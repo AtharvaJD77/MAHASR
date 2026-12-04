@@ -1773,18 +1773,16 @@ const App = {
     });
   },
 
-  // ─── Simulator Hooks & Demo Controls Panel ───────────────────────────────
+  // ─── Simulator Hooks & Floating Notification Preview Panel ───────────────
   setupSimulatorHooks() {
     if (!window.Simulator) return;
 
     // Listen to Simulator events
     window.Simulator.on('onTick', (state) => {
       const simTimeEl = document.getElementById('sim-time');
-      const demoSimTime = document.getElementById('demo-sim-time');
       const timeStr = window.Simulator.getFormattedSimTime();
 
       if (simTimeEl) simTimeEl.textContent = timeStr;
-      if (demoSimTime) demoSimTime.textContent = timeStr;
 
       // Update Live Status if on that screen
       if (this.state.currentScreen === 'live-status') {
@@ -1807,6 +1805,9 @@ const App = {
     window.Simulator.on('onNotification', (notif) => {
       this.showToast(notif.body, notif.type);
       this.updateNotificationBadge();
+      if (this.state.currentScreen === 'notifications') {
+        this.renderNotificationsScreen();
+      }
     });
 
     window.Simulator.on('onPlatformChange', () => {
@@ -1815,64 +1816,140 @@ const App = {
       }
     });
 
-    // Wire Demo Controls Panel Buttons
-    const demoStart = document.getElementById('demo-start');
-    const demoPause = document.getElementById('demo-pause');
-    const demoReset = document.getElementById('demo-reset');
-    const demoSpeed = document.getElementById('demo-speed');
-    const demoSkipBoard = document.getElementById('demo-skip-boarding');
-    const demoSkipTravel = document.getElementById('demo-skip-travel');
-    const demoSkipDest = document.getElementById('demo-skip-destination');
-    const demoDelay = document.getElementById('demo-trigger-delay');
+    // Floating Notification Preview Panel (Presentation Mode)
+    const notifToggle = document.getElementById('notif-demo-toggle');
+    const notifPanel = document.getElementById('notif-demo-panel');
+    const notifClose = document.getElementById('notif-demo-close');
 
-    if (demoStart) demoStart.addEventListener('click', () => window.Simulator.start());
-    if (demoPause) demoPause.addEventListener('click', () => window.Simulator.pause());
-    if (demoReset) demoReset.addEventListener('click', () => {
-      window.Simulator.reset();
-      this.showToast('Simulator reset to origin state', 'info');
-    });
-
-    if (demoSpeed) {
-      demoSpeed.addEventListener('change', (e) => {
-        window.Simulator.setSpeed(Number(e.target.value));
-        this.showToast(`Simulation speed set to ${e.target.value}×`, 'info');
+    if (notifToggle && notifPanel) {
+      notifToggle.addEventListener('click', () => {
+        notifPanel.classList.toggle('hidden');
       });
     }
 
-    if (demoSkipBoard) demoSkipBoard.addEventListener('click', () => {
-      window.Simulator.skipToBoarding();
-      this.navigate('platform');
-      this.showToast('Fast-forwarded to Boarding stage', 'info');
-    });
-
-    if (demoSkipTravel) demoSkipTravel.addEventListener('click', () => {
-      window.Simulator.skipToTravelling();
-      this.navigate('journey-mode');
-      this.showToast('Fast-forwarded to Cruising (300 km/h)', 'info');
-    });
-
-    if (demoSkipDest) demoSkipDest.addEventListener('click', () => {
-      window.Simulator.skipToDestination();
-      this.navigate('journey-mode');
-      this.showToast('Fast-forwarded near Destination station', 'info');
-    });
-
-    if (demoDelay) demoDelay.addEventListener('click', () => {
-      window.Simulator.triggerDelay();
-      this.showToast('Simulated track congestion delay triggered (+12m)', 'warning');
-    });
-
-    // Demo Panel Collapse Toggle
-    const toggleHeader = document.getElementById('demo-panel-toggle');
-    const panel = document.getElementById('demo-controls');
-    const toggleIcon = document.getElementById('demo-toggle-icon');
-    if (toggleHeader && panel) {
-      toggleHeader.addEventListener('click', () => {
-        panel.classList.toggle('collapsed');
-        if (toggleIcon) {
-          toggleIcon.textContent = panel.classList.contains('collapsed') ? '▼' : '▲';
-        }
+    if (notifClose && notifPanel) {
+      notifClose.addEventListener('click', () => {
+        notifPanel.classList.add('hidden');
       });
+    }
+
+    document.querySelectorAll('.notif-demo-btn[data-notif]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        this.triggerPreviewNotification(btn.getAttribute('data-notif'));
+      });
+    });
+  },
+
+  triggerPreviewNotification(kind) {
+    const b = this.state.booking;
+    const sim = window.Simulator;
+    const coach = b?.selectedSeats?.[0]?.coachId || 'B1';
+    const destName = b?.toStation?.name || 'Ahmedabad';
+    const nextStation = sim?.getNextStationName() !== '--' ? sim.getNextStationName() : 'Surat';
+    const currentPlatform = sim?.state?.platform || b?.fromStation?.platform || 1;
+    const nowTime = new Date();
+    const timeLabel = `${nowTime.getHours().toString().padStart(2, '0')}:${nowTime.getMinutes().toString().padStart(2, '0')}`;
+
+    let type = 'info';
+    let icon = 'ℹ️';
+    let title = 'Journey Update';
+    let body = '';
+
+    switch (kind) {
+      case 'departure30':
+        type = 'info';
+        icon = '⏰';
+        title = 'Departure Reminder';
+        body = window.i18n.t('notif.departure30');
+        break;
+      case 'platformAssigned':
+        type = 'info';
+        icon = '🚉';
+        title = 'Platform Assigned';
+        body = window.i18n.t('notif.proceedPlatform', { n: currentPlatform });
+        break;
+      case 'platformChanged': {
+        const oldP = currentPlatform;
+        const newP = oldP === 1 ? 2 : 1;
+        if (sim?.state) {
+          sim.state.platform = newP;
+          sim.state.platformChanged = true;
+          if (sim.state.scheduleStops?.length > 0) {
+            sim.state.scheduleStops[0].platform = newP;
+          }
+          sim.emit('onPlatformChange', { oldPlatform: oldP, newPlatform: newP });
+        }
+        type = 'warning';
+        icon = '⚠️';
+        title = 'Platform Changed';
+        body = window.i18n.t('notif.platformChanged', { old: oldP, new: newP });
+        break;
+      }
+      case 'boardingStarted':
+        if (sim?.state) sim.state.boardingStatus = 'boarding';
+        if (this.state.currentScreen === 'platform') this.renderPlatformScreen();
+        type = 'success';
+        icon = '🚂';
+        title = 'Boarding Started';
+        body = window.i18n.t('notif.boardingStarted', { coach });
+        break;
+      case 'trainDelayed':
+        if (sim?.state) {
+          sim.state.delayMinutes = (sim.state.delayMinutes || 0) + 12;
+        }
+        if (this.state.currentScreen === 'live-status') this.renderLiveStatusScreen();
+        type = 'warning';
+        icon = '⚠️';
+        title = 'Delay Alert';
+        body = window.i18n.t('notif.delayAlert', { mins: sim?.state?.delayMinutes || 12, eta: '08:19' });
+        break;
+      case 'trainDeparted':
+        if (sim?.state) sim.state.boardingStatus = 'departed';
+        type = 'info';
+        icon = '🚄';
+        title = 'Train Departed';
+        body = window.i18n.t('notif.trainDeparted');
+        break;
+      case 'nextStation':
+        type = 'info';
+        icon = '📍';
+        title = 'Next Station';
+        body = window.i18n.t('notif.nextStation', { station: nextStation, mins: 10 });
+        break;
+      case 'approachingDest':
+        type = 'warning';
+        icon = '🏁';
+        title = 'Destination Approaching';
+        body = window.i18n.t('notif.approachingDest', { station: destName });
+        break;
+      case 'arrived':
+        type = 'success';
+        icon = '🎉';
+        title = 'Arrived';
+        body = window.i18n.t('notif.arrived', { station: destName });
+        break;
+      default:
+        return;
+    }
+
+    if (sim?.state?.notifications) {
+      sim.state.notifications.unshift({
+        id: Date.now() + Math.random(),
+        type,
+        icon,
+        title,
+        body,
+        time: timeLabel
+      });
+    }
+
+    this.showToast(body, type);
+    this.updateNotificationBadge();
+    if (this.state.currentScreen === 'notifications') {
+      this.renderNotificationsScreen();
+    }
+    if (this.state.currentScreen === 'journey-mode') {
+      this.renderJourneyModeScreen();
     }
   },
 

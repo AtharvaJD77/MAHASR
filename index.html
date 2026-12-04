@@ -584,40 +584,26 @@
         </button>
       </nav>
       
-      <!-- DEMO CONTROLS PANEL -->
-      <div id="demo-controls" class="demo-panel">
-        <div class="demo-panel-header" id="demo-panel-toggle">
-          <span>🎮 Demo Controls</span>
-          <span id="demo-toggle-icon">▲</span>
+      <!-- FLOATING NOTIFICATION DEMO PANEL (Presentation) -->
+      <div id="notif-demo-panel" class="notif-demo-panel hidden">
+        <div class="notif-demo-header">
+          <span>🔔 Preview Notifications</span>
+          <button id="notif-demo-close" class="notif-demo-close" title="Close">✕</button>
         </div>
-        <div id="demo-panel-body">
-          <div class="demo-row">
-            <button class="demo-btn green" id="demo-start">▶ Start</button>
-            <button class="demo-btn yellow" id="demo-pause">⏸ Pause</button>
-            <button class="demo-btn red" id="demo-reset">↺ Reset</button>
-          </div>
-          <div class="demo-row">
-            <label class="demo-label">Speed:</label>
-            <select id="demo-speed" class="demo-select">
-              <option value="1">1×</option>
-              <option value="5" selected>5×</option>
-              <option value="10">10×</option>
-              <option value="30">30×</option>
-            </select>
-          </div>
-          <div class="demo-row">
-            <button class="demo-btn blue" id="demo-skip-boarding">→ Boarding</button>
-            <button class="demo-btn blue" id="demo-skip-travel">→ Travel</button>
-          </div>
-          <div class="demo-row">
-            <button class="demo-btn blue" id="demo-skip-destination">→ Destination</button>
-            <button class="demo-btn orange" id="demo-trigger-delay">⚠ Delay</button>
-          </div>
-          <div class="demo-time-display">
-            Sim time: <span id="demo-sim-time">--:--</span>
-          </div>
+        <p class="notif-demo-subtitle">Tap any event to preview live passenger alerts:</p>
+        <div class="notif-demo-grid">
+          <button class="notif-demo-btn info" data-notif="departure30">⏰ 30m Departure</button>
+          <button class="notif-demo-btn info" data-notif="platformAssigned">🚉 Platform Ready</button>
+          <button class="notif-demo-btn warning" data-notif="platformChanged">🔄 Platform Change</button>
+          <button class="notif-demo-btn success" data-notif="boardingStarted">🚂 Boarding Started</button>
+          <button class="notif-demo-btn warning" data-notif="trainDelayed">⚠️ Train Delayed</button>
+          <button class="notif-demo-btn info" data-notif="trainDeparted">🚄 Train Departed</button>
+          <button class="notif-demo-btn info" data-notif="nextStation">📍 Next Station</button>
+          <button class="notif-demo-btn warning" data-notif="approachingDest">🏁 Approaching Dest.</button>
+          <button class="notif-demo-btn success notif-demo-btn-full" data-notif="arrived">🎉 Arrived at Destination</button>
         </div>
       </div>
+      <button id="notif-demo-toggle" class="notif-demo-fab" title="Preview Notifications">🔔</button>
       
       <!-- CHAT ASSISTANT WIDGET -->
       <div id="chat-widget" class="chat-widget hidden">

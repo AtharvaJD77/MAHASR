@@ -2003,85 +2003,98 @@ img, svg { display: block; max-width: 100%; }
 }
 
 /* ============================================
-   DEMO CONTROLS
+   FLOATING NOTIFICATION DEMO PANEL
    ============================================ */
-.demo-panel {
+.notif-demo-fab {
   position: absolute;
-  bottom: 70px;
-  right: 10px;
-  width: 200px;
-  background: rgba(11, 42, 74, 0.97);
-  border-radius: var(--radius-md);
-  overflow: hidden;
-  z-index: 100;
-  box-shadow: var(--shadow-lg);
-  font-size: 12px;
+  bottom: 80px;
+  right: 14px;
+  width: 48px;
+  height: 48px;
+  background: var(--orange);
   color: white;
+  border: 2px solid white;
+  border-radius: 50%;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow-lg);
+  z-index: 95;
+  cursor: pointer;
+  transition: transform var(--transition);
 }
 
-.demo-panel-header {
-  padding: 8px 12px;
-  background: rgba(242, 140, 40, 0.9);
+.notif-demo-fab:hover { transform: scale(1.1); }
+
+.notif-demo-panel {
+  position: absolute;
+  bottom: 136px;
+  right: 14px;
+  left: 14px;
+  background: rgba(11, 42, 74, 0.97);
+  backdrop-filter: blur(12px);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  z-index: 100;
+  color: white;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  animation: fadeIn 0.2s ease;
+}
+
+.notif-demo-header {
+  padding: 10px 14px;
+  background: var(--orange);
   display: flex;
   justify-content: space-between;
   align-items: center;
-  cursor: pointer;
   font-weight: 700;
-  font-size: 12px;
+  font-size: 13px;
 }
 
-#demo-panel-body {
-  padding: 10px;
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-}
-
-.demo-row {
+.notif-demo-close {
+  background: rgba(0, 0, 0, 0.15);
+  color: white;
+  border-radius: 50%;
+  width: 24px;
+  height: 24px;
+  font-size: 13px;
   display: flex;
   align-items: center;
-  gap: 6px;
+  justify-content: center;
 }
 
-.demo-btn {
-  flex: 1;
-  padding: 6px 4px;
-  border-radius: 6px;
-  border: none;
+.notif-demo-subtitle {
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.75);
+  padding: 10px 14px 4px;
+}
+
+.notif-demo-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  padding: 8px 14px 14px;
+}
+
+.notif-demo-btn {
+  padding: 9px 8px;
+  border-radius: var(--radius-sm);
   font-size: 11px;
   font-weight: 700;
-  cursor: pointer;
-  transition: all var(--transition);
-}
-
-.demo-btn.green { background: var(--green); color: white; }
-.demo-btn.yellow { background: var(--yellow); color: #333; }
-.demo-btn.red { background: var(--red); color: white; }
-.demo-btn.blue { background: var(--blue); color: white; }
-.demo-btn.orange { background: var(--orange); color: white; }
-.demo-btn:hover { filter: brightness(1.1); }
-
-.demo-label { font-size: 11px; color: rgba(255,255,255,0.7); white-space: nowrap; }
-
-.demo-select {
-  flex: 1;
-  background: rgba(255,255,255,0.1);
   color: white;
-  border: 1px solid rgba(255,255,255,0.2);
-  border-radius: 6px;
-  padding: 5px 6px;
-  font-size: 11px;
-  appearance: none;
+  text-align: left;
+  transition: transform 0.15s ease, filter 0.15s ease;
+  border-left: 3px solid rgba(255, 255, 255, 0.45);
 }
 
-.demo-time-display {
-  font-size: 11px;
-  color: rgba(255,255,255,0.6);
-  text-align: center;
-  padding: 4px;
-}
-
-.demo-panel.collapsed #demo-panel-body { display: none; }
+.notif-demo-btn:hover { filter: brightness(1.12); transform: translateY(-1px); }
+.notif-demo-btn:active { transform: translateY(0); }
+.notif-demo-btn.info { background: rgba(59, 130, 246, 0.85); }
+.notif-demo-btn.success { background: rgba(22, 163, 74, 0.9); }
+.notif-demo-btn.warning { background: rgba(239, 68, 68, 0.85); }
+.notif-demo-btn-full { grid-column: 1 / -1; text-align: center; }
 
 /* ============================================
    CHAT WIDGET
