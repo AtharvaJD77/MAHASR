@@ -1779,11 +1779,6 @@ const App = {
 
     // Listen to Simulator events
     window.Simulator.on('onTick', (state) => {
-      const simTimeEl = document.getElementById('sim-time');
-      const timeStr = window.Simulator.getFormattedSimTime();
-
-      if (simTimeEl) simTimeEl.textContent = timeStr;
-
       // Update Live Status if on that screen
       if (this.state.currentScreen === 'live-status') {
         const speedEl = document.getElementById('live-speed');
